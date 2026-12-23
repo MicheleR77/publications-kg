@@ -15495,6 +15495,22 @@
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
   },
   {
+   "@id": "affinity/2023_Spallone_PiffettiCIPA--2026_Spallone_VirtualTourCarignano",
+   "@type": "kg:TextualAffinity",
+   "kg:between": [
+    {
+     "@id": "publication/2023_Spallone_PiffettiCIPA"
+    },
+    {
+     "@id": "publication/2026_Spallone_VirtualTourCarignano"
+    }
+   ],
+   "kg:score": 0.248,
+   "kg:basis": "reviewed",
+   "kg:status": "inferred",
+   "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
+  },
+  {
    "@id": "affinity/2023_Russo_CanossaFORTMED--2022_Russo_CanossaCastle",
    "@type": "kg:TextualAffinity",
    "kg:between": [

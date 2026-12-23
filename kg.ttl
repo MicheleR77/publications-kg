@@ -1388,6 +1388,14 @@
     kg:score 2.97e-01 ;
     kg:status "inferred" .
 
+<https://micheler77.github.io/publications-kg/affinity/2023_Spallone_PiffettiCIPA--2026_Spallone_VirtualTourCarignano> a kg:TextualAffinity ;
+    kg:basis "reviewed" ;
+    kg:between <https://micheler77.github.io/publications-kg/publication/2023_Spallone_PiffettiCIPA>,
+        <https://micheler77.github.io/publications-kg/publication/2026_Spallone_VirtualTourCarignano> ;
+    kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
+    kg:score 2.48e-01 ;
+    kg:status "inferred" .
+
 <https://micheler77.github.io/publications-kg/affinity/2024_Cappuccino_AlbergoCatenaEGA--2022_Russo_CanossaCastle> a kg:TextualAffinity ;
     kg:basis "shared keywords" ;
     kg:between <https://micheler77.github.io/publications-kg/publication/2022_Russo_CanossaCastle>,
@@ -3533,28 +3541,6 @@
     :url "https://doi.org/10.1007/s00004-026-00880-0" ;
     :volumeNumber "28" .
 
-<https://micheler77.github.io/publications-kg/publication/2026_Spallone_VirtualTourCarignano> a :ScholarlyArticle ;
-    kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/architectural> ;
-    kg:conference [ :location "Berlin (CINIQ @ Fraunhofer HHI)" ;
-            :name "EVA Berlin 2026 - Electronic Media and Visual Arts" ;
-            :year "2026" ] ;
-    kg:irisCode "04b-078" ;
-    kg:irisTypology "04b Atto di convegno in volume" ;
-    kg:publicationType "Conference paper" ;
-    :about <https://micheler77.github.io/publications-kg/keyword/accessibility>,
-        <https://micheler77.github.io/publications-kg/keyword/digital-heritage>,
-        <https://micheler77.github.io/publications-kg/keyword/virtual-tour> ;
-    :author ( <https://micheler77.github.io/publications-kg/person/spallone-roberta> <https://micheler77.github.io/publications-kg/person/russo-michele> <https://micheler77.github.io/publications-kg/person/vitali-marco> <https://micheler77.github.io/publications-kg/person/natta-fabrizio> <https://micheler77.github.io/publications-kg/person/pupi-enrico> <https://micheler77.github.io/publications-kg/person/casciola-martina> <https://micheler77.github.io/publications-kg/person/rinascimento-martina> ) ;
-    :contentLocation <https://micheler77.github.io/publications-kg/place/palazzo-carignano-museum-turin> ;
-    :datePublished "2026" ;
-    :identifier "2026_Spallone_VirtualTourCarignano" ;
-    :inLanguage "ENG" ;
-    :isPartOf <https://micheler77.github.io/publications-kg/venue/eva-berlin-2026-electronic-media-and-visual-arts-intelligence-space-creativity-i> ;
-    :name "Virtual Tour for Heritage Accessibility: The Case of Palazzo Carignano Museum" ;
-    :pagination "210-218" ;
-    :sameAs "https://iris.uniroma1.it/handle/11573/1771091" ;
-    :url "https://hdl.handle.net/11573/1771091" .
-
 <https://micheler77.github.io/publications-kg/publication/2026_Ulivieri_VeronaScholl> a :ScholarlyArticle ;
     kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/architectural> ;
     kg:conference [ :location "Rome, Lazio, Italy" ;
@@ -4674,38 +4660,6 @@
     :url "https://isprs-archives.copernicus.org/articles/XLVIII-M-2-2023/1379/2023/" ;
     :volumeNumber "XLVIII-M-2-2023" .
 
-<https://micheler77.github.io/publications-kg/publication/2023_Spallone_PiffettiCIPA> a :ScholarlyArticle ;
-    kg:anvurClassA "yes" ;
-    kg:anvurScientificArea08 "yes" ;
-    kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/sculptural-design> ;
-    kg:conference [ :location "Florence, Tuscany, Italy" ;
-            :name "CIPA 2023 – Documenting, Understanding, Preserving Cultural Heritage" ;
-            :year "2023" ] ;
-    kg:irisCode "04h-008" ;
-    kg:irisTypology "04h Atto di convegno in rivista scientifica o di classe A" ;
-    kg:openAccess "yes" ;
-    kg:publicationType "Conference paper" ;
-    kg:scopusId "2-s2.0-85164729993" ;
-    :about <https://micheler77.github.io/publications-kg/keyword/accessibility>,
-        <https://micheler77.github.io/publications-kg/keyword/augmented-reality>,
-        <https://micheler77.github.io/publications-kg/keyword/cultural-heritage>,
-        <https://micheler77.github.io/publications-kg/keyword/reconstructive-bim-modelling>,
-        <https://micheler77.github.io/publications-kg/keyword/virtual-reality> ;
-    :abstract "This research, funded through the PNRR Accessibility sector, reconstructs Piffetti's Library in 3D modeling. The library originally occupied a cabinet in Villa della Regina in Turin but is now housed at Palazzo del Quirinale. The interdisciplinary team combines expertise in art history, digital surveying, 3D modeling, and cultural heritage technology to create interactive visualizations through augmented reality and virtual reality, aimed at accessibility." ;
-    :author ( <https://micheler77.github.io/publications-kg/person/spallone-roberta> <https://micheler77.github.io/publications-kg/person/russo-michele> <https://micheler77.github.io/publications-kg/person/teolato-chiara> <https://micheler77.github.io/publications-kg/person/vitali-marco> <https://micheler77.github.io/publications-kg/person/palma-valerio> <https://micheler77.github.io/publications-kg/person/pupi-enrico> ) ;
-    :contentLocation <https://micheler77.github.io/publications-kg/place/turin-piedmont-italy> ;
-    :datePublished "2023" ;
-    :identifier "2023_Spallone_PiffettiCIPA" ;
-    :inLanguage "ENG" ;
-    :isPartOf <https://micheler77.github.io/publications-kg/venue/international-archives-of-the-photogrammetry-remote-sensing-and-spatial-informat> ;
-    :issn "2194-9034" ;
-    :name "Reconstructive 3D modelling and interactive visualization for accessibility of Piffetti's library in the Villa della Regina museum (Turin)" ;
-    :pagination "1485-1492" ;
-    :sameAs "https://doi.org/10.5194/isprs-archives-XLVIII-M-2-2023-1485-2023",
-        "https://iris.uniroma1.it/handle/11573/1684606" ;
-    :url "https://isprs-archives.copernicus.org/articles/XLVIII-M-2-2023/1485/2023/" ;
-    :volumeNumber "XLVIII-M-2-2023" .
-
 <https://micheler77.github.io/publications-kg/publication/2024_Cappuccino_AlbergoCatenaEGA> a :ScholarlyArticle ;
     kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/architectural> ;
     kg:conference [ :location "A Coruña, Galicia, Spain | Porto, Norte, Portugal" ;
@@ -5021,6 +4975,28 @@
     :pagination "147-154" ;
     :publisher "Edifir - Edizioni Firenze" ;
     :sameAs "https://iris.uniroma1.it/handle/11573/1784903" .
+
+<https://micheler77.github.io/publications-kg/publication/2026_Spallone_VirtualTourCarignano> a :ScholarlyArticle ;
+    kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/architectural> ;
+    kg:conference [ :location "Berlin (CINIQ @ Fraunhofer HHI)" ;
+            :name "EVA Berlin 2026 - Electronic Media and Visual Arts" ;
+            :year "2026" ] ;
+    kg:irisCode "04b-078" ;
+    kg:irisTypology "04b Atto di convegno in volume" ;
+    kg:publicationType "Conference paper" ;
+    :about <https://micheler77.github.io/publications-kg/keyword/accessibility>,
+        <https://micheler77.github.io/publications-kg/keyword/digital-heritage>,
+        <https://micheler77.github.io/publications-kg/keyword/virtual-tour> ;
+    :author ( <https://micheler77.github.io/publications-kg/person/spallone-roberta> <https://micheler77.github.io/publications-kg/person/russo-michele> <https://micheler77.github.io/publications-kg/person/vitali-marco> <https://micheler77.github.io/publications-kg/person/natta-fabrizio> <https://micheler77.github.io/publications-kg/person/pupi-enrico> <https://micheler77.github.io/publications-kg/person/casciola-martina> <https://micheler77.github.io/publications-kg/person/rinascimento-martina> ) ;
+    :contentLocation <https://micheler77.github.io/publications-kg/place/palazzo-carignano-museum-turin> ;
+    :datePublished "2026" ;
+    :identifier "2026_Spallone_VirtualTourCarignano" ;
+    :inLanguage "ENG" ;
+    :isPartOf <https://micheler77.github.io/publications-kg/venue/eva-berlin-2026-electronic-media-and-visual-arts-intelligence-space-creativity-i> ;
+    :name "Virtual Tour for Heritage Accessibility: The Case of Palazzo Carignano Museum" ;
+    :pagination "210-218" ;
+    :sameAs "https://iris.uniroma1.it/handle/11573/1771091" ;
+    :url "https://hdl.handle.net/11573/1771091" .
 
 <https://micheler77.github.io/publications-kg/scale/territorial> a skos:Concept ;
     skos:definition "Regional or landscape scale" ;
@@ -5602,6 +5578,38 @@
     :sameAs "https://doi.org/10.12871/9788833397948144",
         "https://iris.uniroma1.it/handle/11573/1669791" ;
     :url "https://doi.org/10.12871/9788833397948144" .
+
+<https://micheler77.github.io/publications-kg/publication/2023_Spallone_PiffettiCIPA> a :ScholarlyArticle ;
+    kg:anvurClassA "yes" ;
+    kg:anvurScientificArea08 "yes" ;
+    kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/sculptural-design> ;
+    kg:conference [ :location "Florence, Tuscany, Italy" ;
+            :name "CIPA 2023 – Documenting, Understanding, Preserving Cultural Heritage" ;
+            :year "2023" ] ;
+    kg:irisCode "04h-008" ;
+    kg:irisTypology "04h Atto di convegno in rivista scientifica o di classe A" ;
+    kg:openAccess "yes" ;
+    kg:publicationType "Conference paper" ;
+    kg:scopusId "2-s2.0-85164729993" ;
+    :about <https://micheler77.github.io/publications-kg/keyword/accessibility>,
+        <https://micheler77.github.io/publications-kg/keyword/augmented-reality>,
+        <https://micheler77.github.io/publications-kg/keyword/cultural-heritage>,
+        <https://micheler77.github.io/publications-kg/keyword/reconstructive-bim-modelling>,
+        <https://micheler77.github.io/publications-kg/keyword/virtual-reality> ;
+    :abstract "This research, funded through the PNRR Accessibility sector, reconstructs Piffetti's Library in 3D modeling. The library originally occupied a cabinet in Villa della Regina in Turin but is now housed at Palazzo del Quirinale. The interdisciplinary team combines expertise in art history, digital surveying, 3D modeling, and cultural heritage technology to create interactive visualizations through augmented reality and virtual reality, aimed at accessibility." ;
+    :author ( <https://micheler77.github.io/publications-kg/person/spallone-roberta> <https://micheler77.github.io/publications-kg/person/russo-michele> <https://micheler77.github.io/publications-kg/person/teolato-chiara> <https://micheler77.github.io/publications-kg/person/vitali-marco> <https://micheler77.github.io/publications-kg/person/palma-valerio> <https://micheler77.github.io/publications-kg/person/pupi-enrico> ) ;
+    :contentLocation <https://micheler77.github.io/publications-kg/place/turin-piedmont-italy> ;
+    :datePublished "2023" ;
+    :identifier "2023_Spallone_PiffettiCIPA" ;
+    :inLanguage "ENG" ;
+    :isPartOf <https://micheler77.github.io/publications-kg/venue/international-archives-of-the-photogrammetry-remote-sensing-and-spatial-informat> ;
+    :issn "2194-9034" ;
+    :name "Reconstructive 3D modelling and interactive visualization for accessibility of Piffetti's library in the Villa della Regina museum (Turin)" ;
+    :pagination "1485-1492" ;
+    :sameAs "https://doi.org/10.5194/isprs-archives-XLVIII-M-2-2023-1485-2023",
+        "https://iris.uniroma1.it/handle/11573/1684606" ;
+    :url "https://isprs-archives.copernicus.org/articles/XLVIII-M-2-2023/1485/2023/" ;
+    :volumeNumber "XLVIII-M-2-2023" .
 
 <https://micheler77.github.io/publications-kg/publication/2024_Cappuccino_HBIMCatena> a :Chapter ;
     kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/architectural> ;

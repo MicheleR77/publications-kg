@@ -856,6 +856,12 @@
    "basis": "shared keywords"
   },
   {
+   "a": "2023_Spallone_PiffettiCIPA",
+   "b": "2026_Spallone_VirtualTourCarignano",
+   "score": 0.248,
+   "basis": "reviewed"
+  },
+  {
    "a": "2023_Russo_CanossaFORTMED",
    "b": "2022_Russo_CanossaCastle",
    "score": 0.623,
