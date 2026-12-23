@@ -9,7 +9,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2002_Alessandri_Tecniche>,
         <https://micheler77.github.io/publications-kg/publication/2003_Alessandri_WoodenCompositeBeams> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.7e-01 ;
+    kg:score 2.68e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2002_Alessandri_Tecniche--2004_Alessandri_HighTechnologyTimber> a kg:TextualAffinity ;
@@ -25,7 +25,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2002_Alessandri_Tecniche>,
         <https://micheler77.github.io/publications-kg/publication/2005_Giunchi_TraviComposteFerraraRinasc> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 5.45e-01 ;
+    kg:score 5.47e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2003_Alessandri_Prime--2002_Alessandri_Tecniche> a kg:TextualAffinity ;
@@ -33,7 +33,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2002_Alessandri_Tecniche>,
         <https://micheler77.github.io/publications-kg/publication/2003_Alessandri_Prime> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 5.05e-01 ;
+    kg:score 5.06e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2003_Alessandri_Prime--2003_Alessandri_WoodenCompositeBeams> a kg:TextualAffinity ;
@@ -41,7 +41,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2003_Alessandri_Prime>,
         <https://micheler77.github.io/publications-kg/publication/2003_Alessandri_WoodenCompositeBeams> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.83e-01 ;
+    kg:score 2.76e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2003_Alessandri_Prime--2004_Alessandri_HighTechnologyTimber> a kg:TextualAffinity ;
@@ -49,7 +49,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2003_Alessandri_Prime>,
         <https://micheler77.github.io/publications-kg/publication/2004_Alessandri_HighTechnologyTimber> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.97e-01 ;
+    kg:score 2.98e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2003_Alessandri_Prime--2005_Giunchi_TraviComposteFerraraRinasc> a kg:TextualAffinity ;
@@ -57,7 +57,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2003_Alessandri_Prime>,
         <https://micheler77.github.io/publications-kg/publication/2005_Giunchi_TraviComposteFerraraRinasc> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 4.76e-01 ;
+    kg:score 4.78e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2004_Alessandri_HighTechnologyTimber--2003_Alessandri_WoodenCompositeBeams> a kg:TextualAffinity ;
@@ -65,7 +65,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2003_Alessandri_WoodenCompositeBeams>,
         <https://micheler77.github.io/publications-kg/publication/2004_Alessandri_HighTechnologyTimber> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 7.4e-01 ;
+    kg:score 7.37e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2005_Gaiani_Reverse--2005_Guidi_BoatHullModeling> a kg:TextualAffinity ;
@@ -97,7 +97,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2005_Gaiani_Reverse>,
         <https://micheler77.github.io/publications-kg/publication/2017_Russo_NavaleModeling> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.16e-01 ;
+    kg:score 3.14e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2005_Gaiani_Reverse--2019_Russo_CurveGenerative> a kg:TextualAffinity ;
@@ -105,7 +105,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2005_Gaiani_Reverse>,
         <https://micheler77.github.io/publications-kg/publication/2019_Russo_CurveGenerative> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.02e-01 ;
+    kg:score 3.01e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2005_Giunchi_TraviComposteFerraraRinasc--2003_Alessandri_WoodenCompositeBeams> a kg:TextualAffinity ;
@@ -113,7 +113,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2003_Alessandri_WoodenCompositeBeams>,
         <https://micheler77.github.io/publications-kg/publication/2005_Giunchi_TraviComposteFerraraRinasc> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.83e-01 ;
+    kg:score 2.77e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2005_Giunchi_TraviComposteFerraraRinasc--2004_Alessandri_HighTechnologyTimber> a kg:TextualAffinity ;
@@ -129,7 +129,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2005_Giunchi_TraviComposteFerraraRinasc>,
         <https://micheler77.github.io/publications-kg/publication/2018_Russo_VillaVerginese> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.61e-01 ;
+    kg:score 2.65e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2005_Guidi_PlasticoRoma3DIM--2005_Guidi_PlasticoRomaMIDECH> a kg:TextualAffinity ;
@@ -145,7 +145,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2005_Guidi_PlasticoRoma3DIM>,
         <https://micheler77.github.io/publications-kg/publication/2005_Guidi_VirtualizingAncientRome> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.83e-01 ;
+    kg:score 3.84e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2005_Guidi_PlasticoRomaGrosseto--2005_Guidi_PlasticoRoma3DIM> a kg:TextualAffinity ;
@@ -153,7 +153,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2005_Guidi_PlasticoRoma3DIM>,
         <https://micheler77.github.io/publications-kg/publication/2005_Guidi_PlasticoRomaGrosseto> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 6.23e-01 ;
+    kg:score 6.26e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2005_Guidi_PlasticoRomaGrosseto--2005_Guidi_PlasticoRomaMIDECH> a kg:TextualAffinity ;
@@ -161,7 +161,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2005_Guidi_PlasticoRomaGrosseto>,
         <https://micheler77.github.io/publications-kg/publication/2005_Guidi_PlasticoRomaMIDECH> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 5.76e-01 ;
+    kg:score 5.77e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2005_Guidi_PlasticoRomaGrosseto--2005_Guidi_VirtualizingAncientRome> a kg:TextualAffinity ;
@@ -169,7 +169,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2005_Guidi_PlasticoRomaGrosseto>,
         <https://micheler77.github.io/publications-kg/publication/2005_Guidi_VirtualizingAncientRome> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.76e-01 ;
+    kg:score 2.8e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2005_Guidi_PlasticoRomaMIDECH--2005_Guidi_VirtualizingAncientRome> a kg:TextualAffinity ;
@@ -177,7 +177,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2005_Guidi_PlasticoRomaMIDECH>,
         <https://micheler77.github.io/publications-kg/publication/2005_Guidi_VirtualizingAncientRome> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.27e-01 ;
+    kg:score 3.28e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2006_Brevi_SalaCariatidi--2005_Gaiani_SalaCariatidi3DArch> a kg:TextualAffinity ;
@@ -185,7 +185,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2005_Gaiani_SalaCariatidi3DArch>,
         <https://micheler77.github.io/publications-kg/publication/2006_Brevi_SalaCariatidi> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 4.86e-01 ;
+    kg:score 4.87e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2006_Gaiani_MetodologieInnovative--2011_Russo_ReverseModelingStorica> a kg:TextualAffinity ;
@@ -193,7 +193,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2006_Gaiani_MetodologieInnovative>,
         <https://micheler77.github.io/publications-kg/publication/2011_Russo_ReverseModelingStorica> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.82e-01 ;
+    kg:score 3.81e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2006_Guidi_DigitizationCityModels--2005_Guidi_PlasticoRoma3DIM> a kg:TextualAffinity ;
@@ -201,7 +201,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2005_Guidi_PlasticoRoma3DIM>,
         <https://micheler77.github.io/publications-kg/publication/2006_Guidi_DigitizationCityModels> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 4.02e-01 ;
+    kg:score 4.03e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2006_Guidi_DigitizationCityModels--2005_Guidi_PlasticoRomaMIDECH> a kg:TextualAffinity ;
@@ -209,7 +209,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2005_Guidi_PlasticoRomaMIDECH>,
         <https://micheler77.github.io/publications-kg/publication/2006_Guidi_DigitizationCityModels> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 4e-01 ;
+    kg:score 4.01e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2006_Guidi_DigitizationCityModels--2005_Guidi_VirtualizingAncientRome> a kg:TextualAffinity ;
@@ -217,7 +217,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2005_Guidi_VirtualizingAncientRome>,
         <https://micheler77.github.io/publications-kg/publication/2006_Guidi_DigitizationCityModels> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.72e-01 ;
+    kg:score 3.74e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2006_Guidi_Threedimensional--2005_Guidi_PlasticoRoma3DIM> a kg:TextualAffinity ;
@@ -233,7 +233,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2005_Guidi_PlasticoRomaGrosseto>,
         <https://micheler77.github.io/publications-kg/publication/2006_Guidi_Threedimensional> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.65e-01 ;
+    kg:score 2.68e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2007_Guidi_PlasticoDigitale--2005_Guidi_PlasticoRoma3DIM> a kg:TextualAffinity ;
@@ -249,7 +249,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2005_Guidi_PlasticoRomaGrosseto>,
         <https://micheler77.github.io/publications-kg/publication/2007_Guidi_PlasticoDigitale> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.24e-01 ;
+    kg:score 3.26e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2007_Guidi_PlasticoDigitale--2005_Guidi_PlasticoRomaMIDECH> a kg:TextualAffinity ;
@@ -257,7 +257,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2005_Guidi_PlasticoRomaMIDECH>,
         <https://micheler77.github.io/publications-kg/publication/2007_Guidi_PlasticoDigitale> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.69e-01 ;
+    kg:score 3.68e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2007_Guidi_PlasticoDigitale--2005_Guidi_VirtualizingAncientRome> a kg:TextualAffinity ;
@@ -265,7 +265,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2005_Guidi_VirtualizingAncientRome>,
         <https://micheler77.github.io/publications-kg/publication/2007_Guidi_PlasticoDigitale> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3e-01 ;
+    kg:score 3.02e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2007_Guidi_PlasticoDigitale--2006_Guidi_DigitizationCityModels> a kg:TextualAffinity ;
@@ -273,7 +273,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2006_Guidi_DigitizationCityModels>,
         <https://micheler77.github.io/publications-kg/publication/2007_Guidi_PlasticoDigitale> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 4.53e-01 ;
+    kg:score 4.51e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2007_Russo_LowCostScanners--2005_Guidi_BoatHullModeling> a kg:TextualAffinity ;
@@ -313,7 +313,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2007_Russo_Tecniche>,
         <https://micheler77.github.io/publications-kg/publication/2010_Guidi_AcquisizioneModellazione> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.54e-01 ;
+    kg:score 2.55e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2007_Russo_Tecniche--2010_Guidi_RilievoScafi> a kg:TextualAffinity ;
@@ -329,7 +329,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2007_Russo_Tecniche>,
         <https://micheler77.github.io/publications-kg/publication/2012_Russo_IntegratedReverse> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.62e-01 ;
+    kg:score 2.61e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2007_Russo_Tecniche--2017_Russo_NavaleModeling> a kg:TextualAffinity ;
@@ -337,7 +337,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2007_Russo_Tecniche>,
         <https://micheler77.github.io/publications-kg/publication/2017_Russo_NavaleModeling> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.89e-01 ;
+    kg:score 2.88e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2008_Guidi_LargeComplexSite--2007_Guidi_PlasticoDigitale> a kg:TextualAffinity ;
@@ -345,7 +345,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2007_Guidi_PlasticoDigitale>,
         <https://micheler77.github.io/publications-kg/publication/2008_Guidi_LargeComplexSite> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.51e-01 ;
+    kg:score 2.53e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2008_Guidi_LargeComplexSite--2008_Guidi_PompeiiForumVSMM> a kg:TextualAffinity ;
@@ -361,7 +361,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2005_Guidi_PlasticoRoma3DIM>,
         <https://micheler77.github.io/publications-kg/publication/2008_Guidi_Virtualizing> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.58e-01 ;
+    kg:score 2.6e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2008_Guidi_Virtualizing--2005_Guidi_VirtualizingAncientRome> a kg:TextualAffinity ;
@@ -377,7 +377,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2006_Guidi_DigitizationCityModels>,
         <https://micheler77.github.io/publications-kg/publication/2008_Guidi_Virtualizing> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.75e-01 ;
+    kg:score 2.77e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2008_Guidi_Virtualizing--2007_Guidi_PlasticoDigitale> a kg:TextualAffinity ;
@@ -385,7 +385,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2007_Guidi_PlasticoDigitale>,
         <https://micheler77.github.io/publications-kg/publication/2008_Guidi_Virtualizing> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.62e-01 ;
+    kg:score 2.63e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2009_Guidi_Diachronic--2011_Guidi_Diachronic3DArch> a kg:TextualAffinity ;
@@ -393,7 +393,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2009_Guidi_Diachronic>,
         <https://micheler77.github.io/publications-kg/publication/2011_Guidi_Diachronic3DArch> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 4.23e-01 ;
+    kg:score 4.22e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2009_Guidi_Diachronic--2011_Russo_IntegratedCH> a kg:TextualAffinity ;
@@ -401,7 +401,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2009_Guidi_Diachronic>,
         <https://micheler77.github.io/publications-kg/publication/2011_Russo_IntegratedCH> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 4.61e-01 ;
+    kg:score 4.6e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2009_Guidi_Multiresolution--2007_Guidi_PlasticoDigitale> a kg:TextualAffinity ;
@@ -409,7 +409,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2007_Guidi_PlasticoDigitale>,
         <https://micheler77.github.io/publications-kg/publication/2009_Guidi_Multiresolution> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.63e-01 ;
+    kg:score 2.64e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2009_Guidi_Multiresolution--2008_Guidi_LargeComplexSite> a kg:TextualAffinity ;
@@ -441,7 +441,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2009_Guidi_Multiresolution>,
         <https://micheler77.github.io/publications-kg/publication/2012_Russo_LaserFotogrammetria> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.53e-01 ;
+    kg:score 2.56e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2009_Guidi_PompeiiForumCAA--2008_Guidi_LargeComplexSite> a kg:TextualAffinity ;
@@ -449,7 +449,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2008_Guidi_LargeComplexSite>,
         <https://micheler77.github.io/publications-kg/publication/2009_Guidi_PompeiiForumCAA> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 8.19e-01 ;
+    kg:score 8.18e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2009_Guidi_PompeiiForumCAA--2008_Guidi_PompeiiForumVSMM> a kg:TextualAffinity ;
@@ -481,7 +481,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2007_Russo_LowCostScanners>,
         <https://micheler77.github.io/publications-kg/publication/2009_Guidi_ResolutionCharacterization> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 5.65e-01 ;
+    kg:score 5.66e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2009_Russo_CharacterizationRange--2007_Russo_LowCostScanners> a kg:TextualAffinity ;
@@ -505,7 +505,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2010_Guidi_AcquisizioneModellazione>,
         <https://micheler77.github.io/publications-kg/publication/2011_Russo_IntegrazioneIndustrialDesign> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.89e-01 ;
+    kg:score 3.92e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2010_Guidi_Performance--2005_Guidi_BoatHullModeling> a kg:TextualAffinity ;
@@ -537,7 +537,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2009_Guidi_ResolutionCharacterization>,
         <https://micheler77.github.io/publications-kg/publication/2010_Guidi_Performance> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 4.72e-01 ;
+    kg:score 4.73e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2010_Guidi_Performance--2009_Russo_CharacterizationRange> a kg:TextualAffinity ;
@@ -553,7 +553,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2010_Guidi_Performance>,
         <https://micheler77.github.io/publications-kg/publication/2011_Guidi_LowCostTOF> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 5.19e-01 ;
+    kg:score 5.2e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2011_Guidi_LowCostTOF--2005_Guidi_BoatHullModeling> a kg:TextualAffinity ;
@@ -561,7 +561,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2005_Guidi_BoatHullModeling>,
         <https://micheler77.github.io/publications-kg/publication/2011_Guidi_LowCostTOF> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.85e-01 ;
+    kg:score 2.86e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2011_Guidi_LowCostTOF--2007_Russo_LowCostScanners> a kg:TextualAffinity ;
@@ -569,7 +569,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2007_Russo_LowCostScanners>,
         <https://micheler77.github.io/publications-kg/publication/2011_Guidi_LowCostTOF> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 5.89e-01 ;
+    kg:score 5.9e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2011_Guidi_LowCostTOF--2009_Guidi_RangeSensorsMarble> a kg:TextualAffinity ;
@@ -577,7 +577,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2009_Guidi_RangeSensorsMarble>,
         <https://micheler77.github.io/publications-kg/publication/2011_Guidi_LowCostTOF> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.95e-01 ;
+    kg:score 2.96e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2011_Guidi_LowCostTOF--2009_Guidi_ResolutionCharacterization> a kg:TextualAffinity ;
@@ -601,7 +601,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2011_Guidi_Diachronic3DArch>,
         <https://micheler77.github.io/publications-kg/publication/2011_Russo_IntegratedCH> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 6.76e-01 ;
+    kg:score 6.75e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2011_Russo_Principali--2012_Russo_LaserFotogrammetria> a kg:TextualAffinity ;
@@ -609,7 +609,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2011_Russo_Principali>,
         <https://micheler77.github.io/publications-kg/publication/2012_Russo_LaserFotogrammetria> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 5.54e-01 ;
+    kg:score 5.51e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2011_Russo_Realitybased--2009_Guidi_Diachronic> a kg:TextualAffinity ;
@@ -625,7 +625,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2011_Russo_IntegratedCH>,
         <https://micheler77.github.io/publications-kg/publication/2011_Russo_Realitybased> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.63e-01 ;
+    kg:score 2.62e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2011_Russo_Realitybased--2025_Spallone_CarignanoAccessibility> a kg:TextualAffinity ;
@@ -633,7 +633,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2011_Russo_Realitybased>,
         <https://micheler77.github.io/publications-kg/publication/2025_Spallone_CarignanoAccessibility> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.56e-01 ;
+    kg:score 2.55e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2011_Russo_RilievoStrumentale--2011_Russo_IntegrazioneIndustrialDesign> a kg:TextualAffinity ;
@@ -641,7 +641,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2011_Russo_IntegrazioneIndustrialDesign>,
         <https://micheler77.github.io/publications-kg/publication/2011_Russo_RilievoStrumentale> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.39e-01 ;
+    kg:score 3.41e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2011_Russo_RoleDigitalModels--2011_Guidi_Diachronic3DArch> a kg:TextualAffinity ;
@@ -649,7 +649,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2011_Guidi_Diachronic3DArch>,
         <https://micheler77.github.io/publications-kg/publication/2011_Russo_RoleDigitalModels> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.22e-01 ;
+    kg:score 3.26e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2011_Russo_RoleDigitalModels--2011_Russo_IntegratedCH> a kg:TextualAffinity ;
@@ -657,7 +657,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2011_Russo_IntegratedCH>,
         <https://micheler77.github.io/publications-kg/publication/2011_Russo_RoleDigitalModels> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.64e-01 ;
+    kg:score 3.67e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2012_Guidi_GGroupMyson--2012_Guidi_ChamArchitecture> a kg:TextualAffinity ;
@@ -673,7 +673,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2012_Guidi_GGroupMyson>,
         <https://micheler77.github.io/publications-kg/publication/2013_Guidi_DigitalReconstruction3DArch> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 5.69e-01 ;
+    kg:score 5.68e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2012_Guidi_GGroupMyson--2013_Guidi_HinduTemplesEVA> a kg:TextualAffinity ;
@@ -681,7 +681,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2012_Guidi_GGroupMyson>,
         <https://micheler77.github.io/publications-kg/publication/2013_Guidi_HinduTemplesEVA> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.95e-01 ;
+    kg:score 3.96e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2012_Russo_IntegratedReverse--2005_Guidi_BoatHullModeling> a kg:TextualAffinity ;
@@ -697,7 +697,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2007_Russo_LowCostScanners>,
         <https://micheler77.github.io/publications-kg/publication/2012_Russo_IntegratedReverse> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.67e-01 ;
+    kg:score 2.68e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2012_Russo_IntegratedReverse--2010_Guidi_AcquisizioneModellazione> a kg:TextualAffinity ;
@@ -705,7 +705,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2010_Guidi_AcquisizioneModellazione>,
         <https://micheler77.github.io/publications-kg/publication/2012_Russo_IntegratedReverse> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.64e-01 ;
+    kg:score 2.62e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2012_Russo_IntegratedReverse--2013_Manferdini_MultiScalar3D> a kg:TextualAffinity ;
@@ -721,7 +721,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2012_Russo_IntegratedReverse>,
         <https://micheler77.github.io/publications-kg/publication/2022_Russo_SpaceGrid3DArch> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.59e-01 ;
+    kg:score 2.6e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2012_Russo_LaserFotogrammetria--2009_Guidi_RangeSensorsMarble> a kg:TextualAffinity ;
@@ -729,7 +729,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2009_Guidi_RangeSensorsMarble>,
         <https://micheler77.github.io/publications-kg/publication/2012_Russo_LaserFotogrammetria> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.83e-01 ;
+    kg:score 2.84e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2012_Russo_LaserFotogrammetria--2013_Manferdini_MultiScalar3D> a kg:TextualAffinity ;
@@ -753,7 +753,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2012_Russo_RappresentazioniComplesse>,
         <https://micheler77.github.io/publications-kg/publication/2013_Russo_RappresentazioneIbrida> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.53e-01 ;
+    kg:score 2.56e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2013_Guidi_DigitalReconstruction3DArch--2012_Guidi_ChamArchitecture> a kg:TextualAffinity ;
@@ -769,7 +769,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2012_Guidi_ChamArchitecture>,
         <https://micheler77.github.io/publications-kg/publication/2013_Guidi_HinduTemplesEVA> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 4e-01 ;
+    kg:score 4.02e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2013_Guidi_HinduTemplesEVA--2013_Guidi_DigitalReconstruction3DArch> a kg:TextualAffinity ;
@@ -785,7 +785,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2013_Guidi_DigitizingMuseum>,
         <https://micheler77.github.io/publications-kg/publication/2013_Guidi_QuickTexturedMesh> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.98e-01 ;
+    kg:score 2.97e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2013_Manferdini_MultiScalar3D--2007_Russo_LowCostScanners> a kg:TextualAffinity ;
@@ -809,7 +809,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2013_Russo_Fotografia>,
         <https://micheler77.github.io/publications-kg/publication/2019_Russo_MobilePhoneImaging> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.8e-01 ;
+    kg:score 2.79e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2013_Russo_Rinascita--2011_Guidi_Diachronic3DArch> a kg:TextualAffinity ;
@@ -817,7 +817,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2011_Guidi_Diachronic3DArch>,
         <https://micheler77.github.io/publications-kg/publication/2013_Russo_Rinascita> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.78e-01 ;
+    kg:score 2.81e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2013_Russo_Rinascita--2012_Guidi_ChamArchitecture> a kg:TextualAffinity ;
@@ -825,7 +825,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2012_Guidi_ChamArchitecture>,
         <https://micheler77.github.io/publications-kg/publication/2013_Russo_Rinascita> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 4.61e-01 ;
+    kg:score 4.63e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2013_Russo_Rinascita--2012_Guidi_GGroupMyson> a kg:TextualAffinity ;
@@ -833,7 +833,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2012_Guidi_GGroupMyson>,
         <https://micheler77.github.io/publications-kg/publication/2013_Russo_Rinascita> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 4.31e-01 ;
+    kg:score 4.32e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2013_Russo_Rinascita--2013_Guidi_DigitalReconstruction3DArch> a kg:TextualAffinity ;
@@ -841,7 +841,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2013_Guidi_DigitalReconstruction3DArch>,
         <https://micheler77.github.io/publications-kg/publication/2013_Russo_Rinascita> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.46e-01 ;
+    kg:score 3.49e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2013_Russo_Rinascita--2013_Guidi_HinduTemplesEVA> a kg:TextualAffinity ;
@@ -849,7 +849,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2013_Guidi_HinduTemplesEVA>,
         <https://micheler77.github.io/publications-kg/publication/2013_Russo_Rinascita> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.18e-01 ;
+    kg:score 3.21e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2014_Guidi_3DSurveyArchaeological--2012_Guidi_ChamArchitecture> a kg:TextualAffinity ;
@@ -873,7 +873,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2012_Russo_LaserFotogrammetria>,
         <https://micheler77.github.io/publications-kg/publication/2014_Guidi_3DSurveyArchaeological> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.58e-01 ;
+    kg:score 2.61e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2014_Guidi_3DSurveyArchaeological--2013_Guidi_DigitalReconstruction3DArch> a kg:TextualAffinity ;
@@ -889,7 +889,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2013_Guidi_HinduTemplesEVA>,
         <https://micheler77.github.io/publications-kg/publication/2014_Guidi_3DSurveyArchaeological> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 5.42e-01 ;
+    kg:score 5.43e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2014_Guidi_3DSurveyArchaeological--2013_Russo_Rinascita> a kg:TextualAffinity ;
@@ -897,7 +897,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2013_Russo_Rinascita>,
         <https://micheler77.github.io/publications-kg/publication/2014_Guidi_3DSurveyArchaeological> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.85e-01 ;
+    kg:score 3.87e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2014_Russo_IntegrationRangeBased--2013_Manferdini_MultiScalar3D> a kg:TextualAffinity ;
@@ -905,7 +905,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2013_Manferdini_MultiScalar3D>,
         <https://micheler77.github.io/publications-kg/publication/2014_Russo_IntegrationRangeBased> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.75e-01 ;
+    kg:score 3.73e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2015_Guidi_MassiveDigitization--2013_Guidi_DigitizingMuseum> a kg:TextualAffinity ;
@@ -921,7 +921,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2013_Guidi_QuickTexturedMesh>,
         <https://micheler77.github.io/publications-kg/publication/2015_Guidi_MassiveDigitization> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.45e-01 ;
+    kg:score 3.46e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2015_Manferdini_AbbaziaPomposa--2011_Russo_Realitybased> a kg:TextualAffinity ;
@@ -929,7 +929,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2011_Russo_Realitybased>,
         <https://micheler77.github.io/publications-kg/publication/2015_Manferdini_AbbaziaPomposa> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.51e-01 ;
+    kg:score 3.53e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2015_Manferdini_AbbaziaPomposa--2014_Russo_AbbaziaPomposaUID> a kg:TextualAffinity ;
@@ -937,7 +937,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2014_Russo_AbbaziaPomposaUID>,
         <https://micheler77.github.io/publications-kg/publication/2015_Manferdini_AbbaziaPomposa> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 4.04e-01 ;
+    kg:score 4.06e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2015_Manferdini_AbbaziaPomposa--2016_Russo_FacciateComplesse> a kg:TextualAffinity ;
@@ -945,7 +945,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2015_Manferdini_AbbaziaPomposa>,
         <https://micheler77.github.io/publications-kg/publication/2016_Russo_FacciateComplesse> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.09e-01 ;
+    kg:score 3.13e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2015_Manferdini_AbbaziaPomposa--2017_Russo_SanMaurelio> a kg:TextualAffinity ;
@@ -969,7 +969,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2011_Russo_IntegrazioneIndustrialDesign>,
         <https://micheler77.github.io/publications-kg/publication/2017_Manferdini_AbbaziaPomposaCont> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.55e-01 ;
+    kg:score 3.59e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2017_Russo_NavaleModeling--2005_Guidi_BoatHullModeling> a kg:TextualAffinity ;
@@ -977,7 +977,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2005_Guidi_BoatHullModeling>,
         <https://micheler77.github.io/publications-kg/publication/2017_Russo_NavaleModeling> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.67e-01 ;
+    kg:score 2.68e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2017_Russo_SanMaurelio--2014_Russo_AbbaziaPomposaUID> a kg:TextualAffinity ;
@@ -993,7 +993,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2016_Russo_FacciateComplesse>,
         <https://micheler77.github.io/publications-kg/publication/2017_Russo_SanMaurelio> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.51e-01 ;
+    kg:score 2.52e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2018_Carnevali_CloseRangeUAV--2007_Russo_LowCostScanners> a kg:TextualAffinity ;
@@ -1001,7 +1001,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2007_Russo_LowCostScanners>,
         <https://micheler77.github.io/publications-kg/publication/2018_Carnevali_CloseRangeUAV> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.72e-01 ;
+    kg:score 2.71e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2018_Russo_UAVFacades--2007_Russo_LowCostScanners> a kg:TextualAffinity ;
@@ -1017,7 +1017,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2018_Carnevali_CloseRangeUAV>,
         <https://micheler77.github.io/publications-kg/publication/2018_Russo_UAVFacades> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 5.37e-01 ;
+    kg:score 5.36e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2019_Camagni_ReverseModeling3DArch--2011_Russo_ReverseModelingStorica> a kg:TextualAffinity ;
@@ -1025,7 +1025,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2011_Russo_ReverseModelingStorica>,
         <https://micheler77.github.io/publications-kg/publication/2019_Camagni_ReverseModeling3DArch> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 4.34e-01 ;
+    kg:score 4.31e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2019_Camagni_ReverseModeling3DArch--2018_Bianchini_MassiveAcquisition> a kg:TextualAffinity ;
@@ -1049,7 +1049,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2017_Carpiceci_PedestrianCyclistic>,
         <https://micheler77.github.io/publications-kg/publication/2019_Carnevali_SphericalDrawing> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.5e-01 ;
+    kg:score 2.51e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2019_Russo_CurveGenerative--2012_Russo_IntegratedReverse> a kg:TextualAffinity ;
@@ -1057,7 +1057,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2012_Russo_IntegratedReverse>,
         <https://micheler77.github.io/publications-kg/publication/2019_Russo_CurveGenerative> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.04e-01 ;
+    kg:score 3.03e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2019_Russo_Fotomodellazione--2017_Russo_NavaleModeling> a kg:TextualAffinity ;
@@ -1065,7 +1065,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2017_Russo_NavaleModeling>,
         <https://micheler77.github.io/publications-kg/publication/2019_Russo_Fotomodellazione> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.21e-01 ;
+    kg:score 3.19e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2019_Russo_JardinEsteAPEGA--2018_Russo_VillaVerginese> a kg:TextualAffinity ;
@@ -1081,7 +1081,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2018_Russo_PalazzoVerginese>,
         <https://micheler77.github.io/publications-kg/publication/2019_Russo_JardinesEste> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.79e-01 ;
+    kg:score 2.8e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2019_Russo_JardinesEste--2018_Russo_VillaVerginese> a kg:TextualAffinity ;
@@ -1105,7 +1105,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2020_Giugliano_DiachronicEGA>,
         <https://micheler77.github.io/publications-kg/publication/2020_Giugliano_PalazzettoBorghese> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 8.56e-01 ;
+    kg:score 8.57e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2020_Grilli_MachineLearningITA--2020_Teruggi_MachineLearningENG> a kg:TextualAffinity ;
@@ -1113,7 +1113,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2020_Grilli_MachineLearningITA>,
         <https://micheler77.github.io/publications-kg/publication/2020_Teruggi_MachineLearningENG> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 6.14e-01 ;
+    kg:score 6.12e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2020_Grilli_MachineLearningITA--2021_Russo_MachineLearningCH> a kg:TextualAffinity ;
@@ -1121,7 +1121,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2020_Grilli_MachineLearningITA>,
         <https://micheler77.github.io/publications-kg/publication/2021_Russo_MachineLearningCH> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 5e-01 ;
+    kg:score 4.97e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2020_Russo_CameraGiove--2025_Spallone_CarignanoStaircase> a kg:TextualAffinity ;
@@ -1129,7 +1129,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2020_Russo_CameraGiove>,
         <https://micheler77.github.io/publications-kg/publication/2025_Spallone_CarignanoStaircase> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.89e-01 ;
+    kg:score 2.9e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2020_Teruggi_MachineLearningENG--2021_Russo_MachineLearningCH> a kg:TextualAffinity ;
@@ -1153,7 +1153,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2021_Russo_AugmentedReality>,
         <https://micheler77.github.io/publications-kg/publication/2023_Cavallari_StreetARt> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 4.17e-01 ;
+    kg:score 4.18e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2021_Russo_AugmentedReality--2023_Giordano_DigitalChallenges> a kg:TextualAffinity ;
@@ -1169,7 +1169,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2021_Russo_AugmentedReality>,
         <https://micheler77.github.io/publications-kg/publication/2023_Russo_AugmentedGeometry> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.29e-01 ;
+    kg:score 3.31e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2021_Russo_SanFedele--2020_Rossi_DipintiLegno> a kg:TextualAffinity ;
@@ -1185,7 +1185,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2005_Gaiani_SalaCariatidi3DArch>,
         <https://micheler77.github.io/publications-kg/publication/2022_Bevilacqua_3DReconVR> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.83e-01 ;
+    kg:score 2.84e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2022_Bevilacqua_3DReconVR--2006_Brevi_SalaCariatidi> a kg:TextualAffinity ;
@@ -1193,7 +1193,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2006_Brevi_SalaCariatidi>,
         <https://micheler77.github.io/publications-kg/publication/2022_Bevilacqua_3DReconVR> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.8e-01 ;
+    kg:score 2.82e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2022_Cavallari_AugmentedStreetArt--2023_Giordano_DigitalChallenges> a kg:TextualAffinity ;
@@ -1209,7 +1209,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2022_Cavallari_AugmentedStreetArt>,
         <https://micheler77.github.io/publications-kg/publication/2023_Russo_AugmentedGeometry> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.92e-01 ;
+    kg:score 2.93e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2022_Cipollone_ElasticJoinery--2004_Alessandri_HighTechnologyTimber> a kg:TextualAffinity ;
@@ -1225,7 +1225,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2018_Russo_UAVFacades>,
         <https://micheler77.github.io/publications-kg/publication/2022_Russo_CanossaUAV> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.73e-01 ;
+    kg:score 2.72e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2022_Russo_SpaceGrid3DArch--2007_Russo_LowCostScanners> a kg:TextualAffinity ;
@@ -1257,7 +1257,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2022_Russo_SpaceGrid3DArch>,
         <https://micheler77.github.io/publications-kg/publication/2023_Billi_MachineLearning> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.39e-01 ;
+    kg:score 3.38e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2023_Cavallari_StreetARt--2022_Cavallari_AugmentedStreetArt> a kg:TextualAffinity ;
@@ -1281,7 +1281,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2023_Cavallari_StreetARt>,
         <https://micheler77.github.io/publications-kg/publication/2023_Russo_AugmentedGeometry> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.86e-01 ;
+    kg:score 2.87e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2023_Giordano_DigitalChallenges--2020_Carnevali_MongeAR> a kg:TextualAffinity ;
@@ -1297,7 +1297,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2023_Giordano_DigitalChallenges>,
         <https://micheler77.github.io/publications-kg/publication/2023_Russo_AugmentedGeometry> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.5e-01 ;
+    kg:score 3.51e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2023_Ippoliti_EsquilineRome--2017_Carpiceci_PedestrianCyclistic> a kg:TextualAffinity ;
@@ -1305,7 +1305,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2017_Carpiceci_PedestrianCyclistic>,
         <https://micheler77.github.io/publications-kg/publication/2023_Ippoliti_EsquilineRome> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.46e-01 ;
+    kg:score 3.47e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2023_Ippoliti_VisualStorytelling--2017_Carpiceci_PedestrianCyclistic> a kg:TextualAffinity ;
@@ -1337,7 +1337,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2023_Ippoliti_VisualStorytelling>,
         <https://micheler77.github.io/publications-kg/publication/2024_Ippoliti_VisualLanguage> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.24e-01 ;
+    kg:score 3.26e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2023_Russo_AugmentedGeometry--2019_Russo_ParametricSurfaces3DArch> a kg:TextualAffinity ;
@@ -1345,7 +1345,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2019_Russo_ParametricSurfaces3DArch>,
         <https://micheler77.github.io/publications-kg/publication/2023_Russo_AugmentedGeometry> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.7e-01 ;
+    kg:score 3.72e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2023_Russo_AugmentedGeometry--2020_Carnevali_MongeAR> a kg:TextualAffinity ;
@@ -1353,7 +1353,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2020_Carnevali_MongeAR>,
         <https://micheler77.github.io/publications-kg/publication/2023_Russo_AugmentedGeometry> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.2e-01 ;
+    kg:score 3.21e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2023_Russo_CanossaBIM--2022_Russo_CanossaCastle> a kg:TextualAffinity ;
@@ -1361,7 +1361,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2022_Russo_CanossaCastle>,
         <https://micheler77.github.io/publications-kg/publication/2023_Russo_CanossaBIM> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 4.37e-01 ;
+    kg:score 4.38e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2023_Russo_CanossaBIM--2023_Russo_CanossaFORTMED> a kg:TextualAffinity ;
@@ -1369,7 +1369,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2023_Russo_CanossaBIM>,
         <https://micheler77.github.io/publications-kg/publication/2023_Russo_CanossaFORTMED> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 4.18e-01 ;
+    kg:score 4.17e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2023_Russo_CanossaFORTMED--2022_Russo_CanossaCastle> a kg:TextualAffinity ;
@@ -1377,7 +1377,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2022_Russo_CanossaCastle>,
         <https://micheler77.github.io/publications-kg/publication/2023_Russo_CanossaFORTMED> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 6.24e-01 ;
+    kg:score 6.23e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2023_Spallone_PiffettiCIPA--2023_Russo_PiffettiAcquisition> a kg:TextualAffinity ;
@@ -1385,15 +1385,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2023_Russo_PiffettiAcquisition>,
         <https://micheler77.github.io/publications-kg/publication/2023_Spallone_PiffettiCIPA> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.96e-01 ;
-    kg:status "inferred" .
-
-<https://micheler77.github.io/publications-kg/affinity/2023_Spallone_PiffettiCIPA--2026_Spallone_VirtualTourCarignano> a kg:TextualAffinity ;
-    kg:basis "shared keywords" ;
-    kg:between <https://micheler77.github.io/publications-kg/publication/2023_Spallone_PiffettiCIPA>,
-        <https://micheler77.github.io/publications-kg/publication/2026_Spallone_VirtualTourCarignano> ;
-    kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.52e-01 ;
+    kg:score 2.97e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2024_Cappuccino_AlbergoCatenaEGA--2022_Russo_CanossaCastle> a kg:TextualAffinity ;
@@ -1409,7 +1401,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2022_Russo_CanossaCastle>,
         <https://micheler77.github.io/publications-kg/publication/2024_Cappuccino_HBIMCatena> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.36e-01 ;
+    kg:score 3.35e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2024_Cappuccino_HBIMCatena--2024_Cappuccino_AlbergoCatenaEGA> a kg:TextualAffinity ;
@@ -1425,7 +1417,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2023_Ippoliti_EsquilineRome>,
         <https://micheler77.github.io/publications-kg/publication/2024_Flenghi_TalkingCities> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.69e-01 ;
+    kg:score 3.7e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2024_Ippoliti_VisualLanguage--2023_Ippoliti_EsquilineRome> a kg:TextualAffinity ;
@@ -1433,7 +1425,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2023_Ippoliti_EsquilineRome>,
         <https://micheler77.github.io/publications-kg/publication/2024_Ippoliti_VisualLanguage> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.92e-01 ;
+    kg:score 3.93e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2024_Ruggiero_HullSurvey--2010_Guidi_RilievoScafi> a kg:TextualAffinity ;
@@ -1441,7 +1433,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2010_Guidi_RilievoScafi>,
         <https://micheler77.github.io/publications-kg/publication/2024_Ruggiero_HullSurvey> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.57e-01 ;
+    kg:score 2.58e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2024_Russo_AutoTagDetection--2021_Russo_AnamorphicWater> a kg:TextualAffinity ;
@@ -1449,7 +1441,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2021_Russo_AnamorphicWater>,
         <https://micheler77.github.io/publications-kg/publication/2024_Russo_AutoTagDetection> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.79e-01 ;
+    kg:score 2.77e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2024_Russo_AutoTagDetection--2024_Russo_MultimediaPhotogrammetry> a kg:TextualAffinity ;
@@ -1489,7 +1481,15 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2023_Russo_CanossaFORTMED>,
         <https://micheler77.github.io/publications-kg/publication/2024_Russo_SantaCaterinaVerona> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.59e-01 ;
+    kg:score 2.6e-01 ;
+    kg:status "inferred" .
+
+<https://micheler77.github.io/publications-kg/affinity/2025_Russo_AIPhotogrammetry--2027_Russo_AdaptivePhotogrammetryDAACH> a kg:TextualAffinity ;
+    kg:basis "shared keywords" ;
+    kg:between <https://micheler77.github.io/publications-kg/publication/2025_Russo_AIPhotogrammetry>,
+        <https://micheler77.github.io/publications-kg/publication/2027_Russo_AdaptivePhotogrammetryDAACH> ;
+    kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
+    kg:score 3.63e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2025_Russo_AlessandriaLuccaFORTMED--2024_Russo_SantaCaterinaVerona> a kg:TextualAffinity ;
@@ -1497,7 +1497,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2024_Russo_SantaCaterinaVerona>,
         <https://micheler77.github.io/publications-kg/publication/2025_Russo_AlessandriaLuccaFORTMED> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.51e-01 ;
+    kg:score 2.52e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2025_Russo_MilitaryArchitecture--2025_Russo_AlessandriaLuccaFORTMED> a kg:TextualAffinity ;
@@ -1513,7 +1513,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2025_Russo_MilitaryArchitecture>,
         <https://micheler77.github.io/publications-kg/publication/2026_Russo_BastionSurvey> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.55e-01 ;
+    kg:score 3.54e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2025_Russo_UnderwaterPhotogrammetry--2024_Russo_AutoTagDetection> a kg:TextualAffinity ;
@@ -1537,7 +1537,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2025_Spallone_CarignanoAccessibility>,
         <https://micheler77.github.io/publications-kg/publication/2026_Spallone_VirtualTourCarignano> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.03e-01 ;
+    kg:score 3.19e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2025_Spallone_CarignanoStaircase--2025_Spallone_CarignanoAccessibility> a kg:TextualAffinity ;
@@ -1553,7 +1553,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2023_Russo_PiffettiAcquisition>,
         <https://micheler77.github.io/publications-kg/publication/2025_Spallone_PiffettiLibrary> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.82e-01 ;
+    kg:score 2.83e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2025_Spallone_PiffettiLibrary--2023_Spallone_PiffettiCIPA> a kg:TextualAffinity ;
@@ -1561,7 +1561,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2023_Spallone_PiffettiCIPA>,
         <https://micheler77.github.io/publications-kg/publication/2025_Spallone_PiffettiLibrary> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 7.76e-01 ;
+    kg:score 7.77e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2026_Giordano_RepresentationBoundaries--2023_Giordano_DigitalChallenges> a kg:TextualAffinity ;
@@ -1577,7 +1577,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2025_Flenghi_OrdiniNeurali>,
         <https://micheler77.github.io/publications-kg/publication/2026_Robotti_PhotographyAI> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.96e-01 ;
+    kg:score 3.95e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2026_Robotti_PhotographyAI--2026_Giordano_RepresentationBoundaries> a kg:TextualAffinity ;
@@ -1585,7 +1585,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2026_Giordano_RepresentationBoundaries>,
         <https://micheler77.github.io/publications-kg/publication/2026_Robotti_PhotographyAI> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.63e-01 ;
+    kg:score 2.62e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2026_Russo_BastionSurvey--2024_Vitali_BastionSanMaurizio> a kg:TextualAffinity ;
@@ -1593,7 +1593,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2024_Vitali_BastionSanMaurizio>,
         <https://micheler77.github.io/publications-kg/publication/2026_Russo_BastionSurvey> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.39e-01 ;
+    kg:score 3.38e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2026_Russo_BastionSurvey--2025_Russo_AlessandriaLuccaFORTMED> a kg:TextualAffinity ;
@@ -1601,7 +1601,15 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2025_Russo_AlessandriaLuccaFORTMED>,
         <https://micheler77.github.io/publications-kg/publication/2026_Russo_BastionSurvey> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 3.25e-01 ;
+    kg:score 3.24e-01 ;
+    kg:status "inferred" .
+
+<https://micheler77.github.io/publications-kg/affinity/2026_Russo_CulturalOverfitting--2026_Russo_RilievoAlgoritmico> a kg:TextualAffinity ;
+    kg:basis "shared keywords" ;
+    kg:between <https://micheler77.github.io/publications-kg/publication/2026_Russo_CulturalOverfitting>,
+        <https://micheler77.github.io/publications-kg/publication/2026_Russo_RilievoAlgoritmico> ;
+    kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
+    kg:score 3.94e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2026_Russo_GPTTreatise--2025_Flenghi_OrdiniNeurali> a kg:TextualAffinity ;
@@ -1617,7 +1625,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2014_Russo_IntegrationRangeBased>,
         <https://micheler77.github.io/publications-kg/publication/2026_Russo_MultiLayered3DSurvey> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 2.99e-01 ;
+    kg:score 2.98e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2026_Russo_PalazzoCarignano--2025_Spallone_CarignanoStaircase> a kg:TextualAffinity ;
@@ -1625,7 +1633,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2025_Spallone_CarignanoStaircase>,
         <https://micheler77.github.io/publications-kg/publication/2026_Russo_PalazzoCarignano> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 6.41e-01 ;
+    kg:score 6.42e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/affinity/2026_Ulivieri_VeronaScholl--2024_Russo_SantaCaterinaVerona> a kg:TextualAffinity ;
@@ -1633,7 +1641,7 @@
     kg:between <https://micheler77.github.io/publications-kg/publication/2024_Russo_SantaCaterinaVerona>,
         <https://micheler77.github.io/publications-kg/publication/2026_Ulivieri_VeronaScholl> ;
     kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
-    kg:score 4.01e-01 ;
+    kg:score 4.02e-01 ;
     kg:status "inferred" .
 
 <https://micheler77.github.io/publications-kg/dataset> a :Dataset ;
@@ -2144,33 +2152,6 @@
     :publisher "Ed. Publica" ;
     :sameAs "https://iris.uniroma1.it/handle/11573/1758526" .
 
-<https://micheler77.github.io/publications-kg/publication/2025_Russo_AIPhotogrammetry> a :ScholarlyArticle ;
-    kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/architectural> ;
-    kg:conference [ :location "Faro, Algarve, Portugal" ;
-            :name "EPIA 2025" ;
-            :year "2025" ] ;
-    kg:irisCode "04b-071" ;
-    kg:irisTypology "04b Atto di convegno in volume" ;
-    kg:openAccess "no" ;
-    kg:publicationType "Conference paper" ;
-    :about <https://micheler77.github.io/publications-kg/keyword/artificial-intelligence>,
-        <https://micheler77.github.io/publications-kg/keyword/bim>,
-        <https://micheler77.github.io/publications-kg/keyword/cultural-heritage>,
-        <https://micheler77.github.io/publications-kg/keyword/hbim>,
-        <https://micheler77.github.io/publications-kg/keyword/photogrammetry> ;
-    :author ( <https://micheler77.github.io/publications-kg/person/russo-michele> <https://micheler77.github.io/publications-kg/person/pupi-enrico> <https://micheler77.github.io/publications-kg/person/flenghi-giulia> <https://micheler77.github.io/publications-kg/person/spallone-roberta> ) ;
-    :datePublished "2025" ;
-    :identifier "2025_Russo_AIPhotogrammetry" ;
-    :inLanguage "ENG" ;
-    :isPartOf <https://micheler77.github.io/publications-kg/venue/progress-in-artificial-intelligence-epia-2025-lecture-notes-in-computer-science-> ;
-    :isbn "9783032051752" ;
-    :issn "1611-3349" ;
-    :name "AI-Driven Adaptive Photogrammetry for Built Heritage Information Modelling" ;
-    :pagination "109-122" ;
-    :publisher "Springer, Cham" ;
-    :sameAs "https://doi.org/10.1007/978-3-032-05176-9_9",
-        "https://iris.uniroma1.it/handle/11573/1746644" .
-
 <https://micheler77.github.io/publications-kg/publication/2026_Flenghi_ByzantineMosaic> a :ScholarlyArticle ;
     kg:anvurClassA "yes" ;
     kg:anvurScientificArea08 "yes" ;
@@ -2203,60 +2184,6 @@
     :url "https://isprs-archives.copernicus.org/articles/XLVIII-2-W12-2026/151/2026/" ;
     :volumeNumber "XLVIII-2/W12-2026" .
 
-<https://micheler77.github.io/publications-kg/publication/2026_Russo_CulturalOverfitting> a :ScholarlyArticle ;
-    kg:anvurClassA "no" ;
-    kg:anvurScientificArea08 "yes" ;
-    kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/not-applicable> ;
-    kg:irisCode "01a-030" ;
-    kg:irisTypology "01a Articolo in rivista" ;
-    kg:openAccess "yes" ;
-    kg:publicationType "Journal article" ;
-    :about <https://micheler77.github.io/publications-kg/keyword/architectural-survey>,
-        <https://micheler77.github.io/publications-kg/keyword/architectural-taxonomy>,
-        <https://micheler77.github.io/publications-kg/keyword/cultural-overfitting>,
-        <https://micheler77.github.io/publications-kg/keyword/deep-learning>,
-        <https://micheler77.github.io/publications-kg/keyword/heritage-datasets> ;
-    :abstract "Architectural survey is a process of knowledge that combines interpretation, established methods of data collection and analysis, and the critical representation of results. Advances in instruments and 3D data management have already profoundly altered this process; the introduction of algorithms for automated or semi-automated classification now risks weakening the link between survey, interpretation and understanding of architecture. Every classification presupposes a theory of architecture: a set of categories, a canon of reference buildings, a definition of the boundaries between elements and materials. This article argues that the main epistemological risk of algorithmic survey lies less in the accuracy of models than in the narrowness of the architectural knowledge they embed, a condition defined here as cultural overfitting. It distinguishes four levels of the phenomenon (corpus, taxonomy, morphological canon, stratification over time), with attention to what taxonomies fail to represent, such as designed voids and transformations. A critical reading of the main public datasets reveals a prevalence of European religious and monumental architecture and formal taxonomies shared across datasets; fortified architecture, virtually absent, is discussed as a limit case. The article concludes with principles for culturally situated models that preserve the relationship between architecture and knowledge." ;
-    :author ( <https://micheler77.github.io/publications-kg/person/russo-michele> ) ;
-    :datePublished "2026" ;
-    :identifier "2026_Russo_CulturalOverfitting" ;
-    :inLanguage "ENG" ;
-    :isPartOf <https://micheler77.github.io/publications-kg/venue/vlc-arquitectura> ;
-    :issn "2341-3050 (e-ISSN 2341-2747)" ;
-    :issueNumber "2" ;
-    :name "Cultural overfitting: the architectural canon behind algorithmic survey" ;
-    :pagination "247-261" ;
-    :publisher "Universitat Politècnica de València" ;
-    :sameAs "https://doi.org/10.4995/vlc.2026.27391",
-        "https://iris.uniroma1.it/handle/11573/1781277" ;
-    :url "https://doi.org/10.4995/vlc.2026.27391" ;
-    :volumeNumber "13" .
-
-<https://micheler77.github.io/publications-kg/publication/2026_Russo_RilievoAlgoritmico> a :ScholarlyArticle ;
-    kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/not-applicable> ;
-    kg:conference [ :location "Firenze, Tuscany, Italy" ;
-            :name "FORMA releviī" ;
-            :year "2026" ] ;
-    kg:irisCode "04b-079" ;
-    kg:irisTypology "04b Atto di convegno in volume" ;
-    kg:publicationType "Conference paper" ;
-    :about <https://micheler77.github.io/publications-kg/keyword/architectural-survey>,
-        <https://micheler77.github.io/publications-kg/keyword/cultural-overfitting>,
-        <https://micheler77.github.io/publications-kg/keyword/deep-learning>,
-        <https://micheler77.github.io/publications-kg/keyword/knowledge-graph>,
-        <https://micheler77.github.io/publications-kg/keyword/machine-learning>,
-        <https://micheler77.github.io/publications-kg/keyword/point-cloud-classification> ;
-    :author ( <https://micheler77.github.io/publications-kg/person/russo-michele> ) ;
-    :datePublished "2026" ;
-    :identifier "2026_Russo_RilievoAlgoritmico" ;
-    :inLanguage "ITA" ;
-    :isPartOf <https://micheler77.github.io/publications-kg/venue/forma-relevii-leredita-e-il-futuro-della-documentazione-del-patrimonio-tra-misur> ;
-    :isbn "9788892804661" ;
-    :name "Il rilievo algoritmico dell’architettura: automazione è conoscenza?" ;
-    :pagination "147-154" ;
-    :publisher "Edifir - Edizioni Firenze" ;
-    :sameAs "https://iris.uniroma1.it/handle/11573/1784903" .
-
 <https://micheler77.github.io/publications-kg/publication/2026_Spallone_CarignanoHBIM> a :ScholarlyArticle ;
     kg:anvurClassA "yes" ;
     kg:anvurScientificArea08 "yes" ;
@@ -2287,35 +2214,6 @@
         "https://iris.uniroma1.it/handle/11573/1762132" ;
     :url "https://isprs-archives.copernicus.org/articles/XLVIII-2-W12-2026/455/2026/" ;
     :volumeNumber "XLVIII-2/W12-2026" .
-
-<https://micheler77.github.io/publications-kg/publication/2027_Russo_AdaptivePhotogrammetryDAACH> a :ScholarlyArticle ;
-    kg:anvurClassA "yes" ;
-    kg:anvurScientificArea08 "yes" ;
-    kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/architectural> ;
-    kg:irisCode "01a-031" ;
-    kg:irisTypology "01a Articolo in rivista" ;
-    kg:openAccess "no" ;
-    kg:publicationType "Journal article" ;
-    :about <https://micheler77.github.io/publications-kg/keyword/artificial-intelligence>,
-        <https://micheler77.github.io/publications-kg/keyword/deep-learning>,
-        <https://micheler77.github.io/publications-kg/keyword/fortifications>,
-        <https://micheler77.github.io/publications-kg/keyword/hbim>,
-        <https://micheler77.github.io/publications-kg/keyword/photogrammetry>,
-        <https://micheler77.github.io/publications-kg/keyword/uav-survey> ;
-    :author ( <https://micheler77.github.io/publications-kg/person/russo-michele> <https://micheler77.github.io/publications-kg/person/pupi-enrico> <https://micheler77.github.io/publications-kg/person/flenghi-giulia> <https://micheler77.github.io/publications-kg/person/spallone-roberta> ) ;
-    :contentLocation <https://micheler77.github.io/publications-kg/place/lucca-tuscany-italy> ;
-    :datePublished "2027" ;
-    :identifier "2027_Russo_AdaptivePhotogrammetryDAACH" ;
-    :inLanguage "ENG" ;
-    :isPartOf <https://micheler77.github.io/publications-kg/venue/digital-applications-in-archaeology-and-cultural-heritage> ;
-    :issn "2212-0548" ;
-    :name "Adaptive photogrammetry for heritage building documentation" ;
-    :pagination "e00612 (pp. 1-13)" ;
-    :publisher "Elsevier" ;
-    :sameAs "https://doi.org/10.1016/j.daach.2026.e00612",
-        "https://iris.uniroma1.it/handle/11573/1783982" ;
-    :url "https://doi.org/10.1016/j.daach.2026.e00612" ;
-    :volumeNumber "44" .
 
 <https://micheler77.github.io/publications-kg/scale/detail> a skos:Concept ;
     skos:definition "Constructive or decorative detail scale" ;
@@ -3519,6 +3417,62 @@
         "https://iris.uniroma1.it/handle/11573/1709501" ;
     :url "http://ocs.editorial.upv.es/index.php/FORTMED/FORTMED2024/paper/view/18110" .
 
+<https://micheler77.github.io/publications-kg/publication/2025_Russo_AIPhotogrammetry> a :ScholarlyArticle ;
+    kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/architectural> ;
+    kg:conference [ :location "Faro, Algarve, Portugal" ;
+            :name "EPIA 2025" ;
+            :year "2025" ] ;
+    kg:irisCode "04b-071" ;
+    kg:irisTypology "04b Atto di convegno in volume" ;
+    kg:openAccess "no" ;
+    kg:publicationType "Conference paper" ;
+    :about <https://micheler77.github.io/publications-kg/keyword/artificial-intelligence>,
+        <https://micheler77.github.io/publications-kg/keyword/bim>,
+        <https://micheler77.github.io/publications-kg/keyword/cultural-heritage>,
+        <https://micheler77.github.io/publications-kg/keyword/hbim>,
+        <https://micheler77.github.io/publications-kg/keyword/photogrammetry> ;
+    :author ( <https://micheler77.github.io/publications-kg/person/russo-michele> <https://micheler77.github.io/publications-kg/person/pupi-enrico> <https://micheler77.github.io/publications-kg/person/flenghi-giulia> <https://micheler77.github.io/publications-kg/person/spallone-roberta> ) ;
+    :datePublished "2025" ;
+    :identifier "2025_Russo_AIPhotogrammetry" ;
+    :inLanguage "ENG" ;
+    :isPartOf <https://micheler77.github.io/publications-kg/venue/progress-in-artificial-intelligence-epia-2025-lecture-notes-in-computer-science-> ;
+    :isbn "9783032051752" ;
+    :issn "1611-3349" ;
+    :name "AI-Driven Adaptive Photogrammetry for Built Heritage Information Modelling" ;
+    :pagination "109-122" ;
+    :publisher "Springer, Cham" ;
+    :sameAs "https://doi.org/10.1007/978-3-032-05176-9_9",
+        "https://iris.uniroma1.it/handle/11573/1746644" .
+
+<https://micheler77.github.io/publications-kg/publication/2026_Russo_CulturalOverfitting> a :ScholarlyArticle ;
+    kg:anvurClassA "no" ;
+    kg:anvurScientificArea08 "yes" ;
+    kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/not-applicable> ;
+    kg:irisCode "01a-030" ;
+    kg:irisTypology "01a Articolo in rivista" ;
+    kg:openAccess "yes" ;
+    kg:publicationType "Journal article" ;
+    :about <https://micheler77.github.io/publications-kg/keyword/architectural-survey>,
+        <https://micheler77.github.io/publications-kg/keyword/architectural-taxonomy>,
+        <https://micheler77.github.io/publications-kg/keyword/cultural-overfitting>,
+        <https://micheler77.github.io/publications-kg/keyword/deep-learning>,
+        <https://micheler77.github.io/publications-kg/keyword/heritage-datasets> ;
+    :abstract "Architectural survey is a process of knowledge that combines interpretation, established methods of data collection and analysis, and the critical representation of results. Advances in instruments and 3D data management have already profoundly altered this process; the introduction of algorithms for automated or semi-automated classification now risks weakening the link between survey, interpretation and understanding of architecture. Every classification presupposes a theory of architecture: a set of categories, a canon of reference buildings, a definition of the boundaries between elements and materials. This article argues that the main epistemological risk of algorithmic survey lies less in the accuracy of models than in the narrowness of the architectural knowledge they embed, a condition defined here as cultural overfitting. It distinguishes four levels of the phenomenon (corpus, taxonomy, morphological canon, stratification over time), with attention to what taxonomies fail to represent, such as designed voids and transformations. A critical reading of the main public datasets reveals a prevalence of European religious and monumental architecture and formal taxonomies shared across datasets; fortified architecture, virtually absent, is discussed as a limit case. The article concludes with principles for culturally situated models that preserve the relationship between architecture and knowledge." ;
+    :author ( <https://micheler77.github.io/publications-kg/person/russo-michele> ) ;
+    :datePublished "2026" ;
+    :identifier "2026_Russo_CulturalOverfitting" ;
+    :inLanguage "ENG" ;
+    :isPartOf <https://micheler77.github.io/publications-kg/venue/vlc-arquitectura> ;
+    :issn "2341-3050 (e-ISSN 2341-2747)" ;
+    :issueNumber "2" ;
+    :name "Cultural overfitting: the architectural canon behind algorithmic survey" ;
+    :pagination "247-261" ;
+    :publisher "Universitat Politècnica de València" ;
+    :sameAs "https://doi.org/10.4995/vlc.2026.27391",
+        "https://iris.uniroma1.it/handle/11573/1781277" ;
+    :url "https://doi.org/10.4995/vlc.2026.27391" ;
+    :volumeNumber "13" .
+
 <https://micheler77.github.io/publications-kg/publication/2026_Russo_GPTTreatise> a :Chapter ;
     kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/not-applicable> ;
     kg:irisCode "02a-035" ;
@@ -3571,6 +3525,53 @@
     :url "https://doi.org/10.1007/s00004-026-00880-0" ;
     :volumeNumber "28" .
 
+<https://micheler77.github.io/publications-kg/publication/2026_Russo_RilievoAlgoritmico> a :ScholarlyArticle ;
+    kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/not-applicable> ;
+    kg:conference [ :location "Firenze, Tuscany, Italy" ;
+            :name "FORMA releviī" ;
+            :year "2026" ] ;
+    kg:irisCode "04b-079" ;
+    kg:irisTypology "04b Atto di convegno in volume" ;
+    kg:publicationType "Conference paper" ;
+    :about <https://micheler77.github.io/publications-kg/keyword/architectural-survey>,
+        <https://micheler77.github.io/publications-kg/keyword/cultural-overfitting>,
+        <https://micheler77.github.io/publications-kg/keyword/deep-learning>,
+        <https://micheler77.github.io/publications-kg/keyword/knowledge-graph>,
+        <https://micheler77.github.io/publications-kg/keyword/machine-learning>,
+        <https://micheler77.github.io/publications-kg/keyword/point-cloud-classification> ;
+    :author ( <https://micheler77.github.io/publications-kg/person/russo-michele> ) ;
+    :datePublished "2026" ;
+    :identifier "2026_Russo_RilievoAlgoritmico" ;
+    :inLanguage "ITA" ;
+    :isPartOf <https://micheler77.github.io/publications-kg/venue/forma-relevii-leredita-e-il-futuro-della-documentazione-del-patrimonio-tra-misur> ;
+    :isbn "9788892804661" ;
+    :name "Il rilievo algoritmico dell’architettura: automazione è conoscenza?" ;
+    :pagination "147-154" ;
+    :publisher "Edifir - Edizioni Firenze" ;
+    :sameAs "https://iris.uniroma1.it/handle/11573/1784903" .
+
+<https://micheler77.github.io/publications-kg/publication/2026_Spallone_VirtualTourCarignano> a :ScholarlyArticle ;
+    kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/architectural> ;
+    kg:conference [ :location "Berlin (CINIQ @ Fraunhofer HHI)" ;
+            :name "EVA Berlin 2026 - Electronic Media and Visual Arts" ;
+            :year "2026" ] ;
+    kg:irisCode "04b-078" ;
+    kg:irisTypology "04b Atto di convegno in volume" ;
+    kg:publicationType "Conference paper" ;
+    :about <https://micheler77.github.io/publications-kg/keyword/accessibility>,
+        <https://micheler77.github.io/publications-kg/keyword/digital-heritage>,
+        <https://micheler77.github.io/publications-kg/keyword/virtual-tour> ;
+    :author ( <https://micheler77.github.io/publications-kg/person/spallone-roberta> <https://micheler77.github.io/publications-kg/person/russo-michele> <https://micheler77.github.io/publications-kg/person/vitali-marco> <https://micheler77.github.io/publications-kg/person/natta-fabrizio> <https://micheler77.github.io/publications-kg/person/pupi-enrico> <https://micheler77.github.io/publications-kg/person/casciola-martina> <https://micheler77.github.io/publications-kg/person/rinascimento-martina> ) ;
+    :contentLocation <https://micheler77.github.io/publications-kg/place/palazzo-carignano-museum-turin> ;
+    :datePublished "2026" ;
+    :identifier "2026_Spallone_VirtualTourCarignano" ;
+    :inLanguage "ENG" ;
+    :isPartOf <https://micheler77.github.io/publications-kg/venue/eva-berlin-2026-electronic-media-and-visual-arts-intelligence-space-creativity-i> ;
+    :name "Virtual Tour for Heritage Accessibility: The Case of Palazzo Carignano Museum" ;
+    :pagination "210-218" ;
+    :sameAs "https://iris.uniroma1.it/handle/11573/1771091" ;
+    :url "https://hdl.handle.net/11573/1771091" .
+
 <https://micheler77.github.io/publications-kg/publication/2026_Ulivieri_VeronaScholl> a :ScholarlyArticle ;
     kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/architectural> ;
     kg:conference [ :location "Rome, Lazio, Italy" ;
@@ -3598,6 +3599,35 @@
     :sameAs "https://doi.org/10.4995/Fortmed2026.2026.21376",
         "https://iris.uniroma1.it/handle/11573/1762124" ;
     :url "https://ocs.editorial.upv.es/index.php/FORTMED/FORTMED2026/paper/view/21376" .
+
+<https://micheler77.github.io/publications-kg/publication/2027_Russo_AdaptivePhotogrammetryDAACH> a :ScholarlyArticle ;
+    kg:anvurClassA "yes" ;
+    kg:anvurScientificArea08 "yes" ;
+    kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/architectural> ;
+    kg:irisCode "01a-031" ;
+    kg:irisTypology "01a Articolo in rivista" ;
+    kg:openAccess "no" ;
+    kg:publicationType "Journal article" ;
+    :about <https://micheler77.github.io/publications-kg/keyword/artificial-intelligence>,
+        <https://micheler77.github.io/publications-kg/keyword/deep-learning>,
+        <https://micheler77.github.io/publications-kg/keyword/fortifications>,
+        <https://micheler77.github.io/publications-kg/keyword/hbim>,
+        <https://micheler77.github.io/publications-kg/keyword/photogrammetry>,
+        <https://micheler77.github.io/publications-kg/keyword/uav-survey> ;
+    :author ( <https://micheler77.github.io/publications-kg/person/russo-michele> <https://micheler77.github.io/publications-kg/person/pupi-enrico> <https://micheler77.github.io/publications-kg/person/flenghi-giulia> <https://micheler77.github.io/publications-kg/person/spallone-roberta> ) ;
+    :contentLocation <https://micheler77.github.io/publications-kg/place/lucca-tuscany-italy> ;
+    :datePublished "2027" ;
+    :identifier "2027_Russo_AdaptivePhotogrammetryDAACH" ;
+    :inLanguage "ENG" ;
+    :isPartOf <https://micheler77.github.io/publications-kg/venue/digital-applications-in-archaeology-and-cultural-heritage> ;
+    :issn "2212-0548" ;
+    :name "Adaptive photogrammetry for heritage building documentation" ;
+    :pagination "e00612 (pp. 1-13)" ;
+    :publisher "Elsevier" ;
+    :sameAs "https://doi.org/10.1016/j.daach.2026.e00612",
+        "https://iris.uniroma1.it/handle/11573/1783982" ;
+    :url "https://doi.org/10.1016/j.daach.2026.e00612" ;
+    :volumeNumber "44" .
 
 <https://micheler77.github.io/publications-kg/theme/education> a skos:Concept ;
     skos:inScheme <https://micheler77.github.io/publications-kg/scheme/macro-themes> ;
@@ -4661,6 +4691,38 @@
     :url "https://isprs-archives.copernicus.org/articles/XLVIII-M-2-2023/1379/2023/" ;
     :volumeNumber "XLVIII-M-2-2023" .
 
+<https://micheler77.github.io/publications-kg/publication/2023_Spallone_PiffettiCIPA> a :ScholarlyArticle ;
+    kg:anvurClassA "yes" ;
+    kg:anvurScientificArea08 "yes" ;
+    kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/sculptural-design> ;
+    kg:conference [ :location "Florence, Tuscany, Italy" ;
+            :name "CIPA 2023 – Documenting, Understanding, Preserving Cultural Heritage" ;
+            :year "2023" ] ;
+    kg:irisCode "04h-008" ;
+    kg:irisTypology "04h Atto di convegno in rivista scientifica o di classe A" ;
+    kg:openAccess "yes" ;
+    kg:publicationType "Conference paper" ;
+    kg:scopusId "2-s2.0-85164729993" ;
+    :about <https://micheler77.github.io/publications-kg/keyword/accessibility>,
+        <https://micheler77.github.io/publications-kg/keyword/augmented-reality>,
+        <https://micheler77.github.io/publications-kg/keyword/cultural-heritage>,
+        <https://micheler77.github.io/publications-kg/keyword/reconstructive-bim-modelling>,
+        <https://micheler77.github.io/publications-kg/keyword/virtual-reality> ;
+    :abstract "This research, funded through the PNRR Accessibility sector, reconstructs Piffetti's Library in 3D modeling. The library originally occupied a cabinet in Villa della Regina in Turin but is now housed at Palazzo del Quirinale. The interdisciplinary team combines expertise in art history, digital surveying, 3D modeling, and cultural heritage technology to create interactive visualizations through augmented reality and virtual reality, aimed at accessibility." ;
+    :author ( <https://micheler77.github.io/publications-kg/person/spallone-roberta> <https://micheler77.github.io/publications-kg/person/russo-michele> <https://micheler77.github.io/publications-kg/person/teolato-chiara> <https://micheler77.github.io/publications-kg/person/vitali-marco> <https://micheler77.github.io/publications-kg/person/palma-valerio> <https://micheler77.github.io/publications-kg/person/pupi-enrico> ) ;
+    :contentLocation <https://micheler77.github.io/publications-kg/place/turin-piedmont-italy> ;
+    :datePublished "2023" ;
+    :identifier "2023_Spallone_PiffettiCIPA" ;
+    :inLanguage "ENG" ;
+    :isPartOf <https://micheler77.github.io/publications-kg/venue/international-archives-of-the-photogrammetry-remote-sensing-and-spatial-informat> ;
+    :issn "2194-9034" ;
+    :name "Reconstructive 3D modelling and interactive visualization for accessibility of Piffetti's library in the Villa della Regina museum (Turin)" ;
+    :pagination "1485-1492" ;
+    :sameAs "https://doi.org/10.5194/isprs-archives-XLVIII-M-2-2023-1485-2023",
+        "https://iris.uniroma1.it/handle/11573/1684606" ;
+    :url "https://isprs-archives.copernicus.org/articles/XLVIII-M-2-2023/1485/2023/" ;
+    :volumeNumber "XLVIII-M-2-2023" .
+
 <https://micheler77.github.io/publications-kg/publication/2024_Cappuccino_AlbergoCatenaEGA> a :ScholarlyArticle ;
     kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/architectural> ;
     kg:conference [ :location "A Coruña, Galicia, Spain | Porto, Norte, Portugal" ;
@@ -4973,28 +5035,6 @@
         "https://iris.uniroma1.it/handle/11573/1762131" ;
     :url "https://isprs-archives.copernicus.org/articles/XLVIII-2-W12-2026/415/2026/" ;
     :volumeNumber "XLVIII-2/W12-2026" .
-
-<https://micheler77.github.io/publications-kg/publication/2026_Spallone_VirtualTourCarignano> a :ScholarlyArticle ;
-    kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/architectural> ;
-    kg:conference [ :location "Berlin (CINIQ @ Fraunhofer HHI)" ;
-            :name "EVA Berlin 2026 - Electronic Media and Visual Arts" ;
-            :year "2026" ] ;
-    kg:irisCode "04b-078" ;
-    kg:irisTypology "04b Atto di convegno in volume" ;
-    kg:publicationType "Conference paper" ;
-    :about <https://micheler77.github.io/publications-kg/keyword/accessibility>,
-        <https://micheler77.github.io/publications-kg/keyword/digital-heritage>,
-        <https://micheler77.github.io/publications-kg/keyword/virtual-tour> ;
-    :author ( <https://micheler77.github.io/publications-kg/person/spallone-roberta> <https://micheler77.github.io/publications-kg/person/russo-michele> <https://micheler77.github.io/publications-kg/person/vitali-marco> <https://micheler77.github.io/publications-kg/person/natta-fabrizio> <https://micheler77.github.io/publications-kg/person/pupi-enrico> <https://micheler77.github.io/publications-kg/person/casciola-martina> <https://micheler77.github.io/publications-kg/person/rinascimento-martina> ) ;
-    :contentLocation <https://micheler77.github.io/publications-kg/place/palazzo-carignano-museum-turin> ;
-    :datePublished "2026" ;
-    :identifier "2026_Spallone_VirtualTourCarignano" ;
-    :inLanguage "ENG" ;
-    :isPartOf <https://micheler77.github.io/publications-kg/venue/eva-berlin-2026-electronic-media-and-visual-arts-intelligence-space-creativity-i> ;
-    :name "Virtual Tour for Heritage Accessibility: The Case of Palazzo Carignano Museum" ;
-    :pagination "210-218" ;
-    :sameAs "https://iris.uniroma1.it/handle/11573/1771091" ;
-    :url "https://hdl.handle.net/11573/1771091" .
 
 <https://micheler77.github.io/publications-kg/scale/territorial> a skos:Concept ;
     skos:definition "Regional or landscape scale" ;
@@ -5576,38 +5616,6 @@
     :sameAs "https://doi.org/10.12871/9788833397948144",
         "https://iris.uniroma1.it/handle/11573/1669791" ;
     :url "https://doi.org/10.12871/9788833397948144" .
-
-<https://micheler77.github.io/publications-kg/publication/2023_Spallone_PiffettiCIPA> a :ScholarlyArticle ;
-    kg:anvurClassA "yes" ;
-    kg:anvurScientificArea08 "yes" ;
-    kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/sculptural-design> ;
-    kg:conference [ :location "Florence, Tuscany, Italy" ;
-            :name "CIPA 2023 – Documenting, Understanding, Preserving Cultural Heritage" ;
-            :year "2023" ] ;
-    kg:irisCode "04h-008" ;
-    kg:irisTypology "04h Atto di convegno in rivista scientifica o di classe A" ;
-    kg:openAccess "yes" ;
-    kg:publicationType "Conference paper" ;
-    kg:scopusId "2-s2.0-85164729993" ;
-    :about <https://micheler77.github.io/publications-kg/keyword/accessibility>,
-        <https://micheler77.github.io/publications-kg/keyword/augmented-reality>,
-        <https://micheler77.github.io/publications-kg/keyword/cultural-heritage>,
-        <https://micheler77.github.io/publications-kg/keyword/reconstructive-bim-modelling>,
-        <https://micheler77.github.io/publications-kg/keyword/virtual-reality> ;
-    :abstract "This research, funded through the PNRR Accessibility sector, reconstructs Piffetti's Library in 3D modeling. The library originally occupied a cabinet in Villa della Regina in Turin but is now housed at Palazzo del Quirinale. The interdisciplinary team combines expertise in art history, digital surveying, 3D modeling, and cultural heritage technology to create interactive visualizations through augmented reality and virtual reality, aimed at accessibility." ;
-    :author ( <https://micheler77.github.io/publications-kg/person/spallone-roberta> <https://micheler77.github.io/publications-kg/person/russo-michele> <https://micheler77.github.io/publications-kg/person/teolato-chiara> <https://micheler77.github.io/publications-kg/person/vitali-marco> <https://micheler77.github.io/publications-kg/person/palma-valerio> <https://micheler77.github.io/publications-kg/person/pupi-enrico> ) ;
-    :contentLocation <https://micheler77.github.io/publications-kg/place/turin-piedmont-italy> ;
-    :datePublished "2023" ;
-    :identifier "2023_Spallone_PiffettiCIPA" ;
-    :inLanguage "ENG" ;
-    :isPartOf <https://micheler77.github.io/publications-kg/venue/international-archives-of-the-photogrammetry-remote-sensing-and-spatial-informat> ;
-    :issn "2194-9034" ;
-    :name "Reconstructive 3D modelling and interactive visualization for accessibility of Piffetti's library in the Villa della Regina museum (Turin)" ;
-    :pagination "1485-1492" ;
-    :sameAs "https://doi.org/10.5194/isprs-archives-XLVIII-M-2-2023-1485-2023",
-        "https://iris.uniroma1.it/handle/11573/1684606" ;
-    :url "https://isprs-archives.copernicus.org/articles/XLVIII-M-2-2023/1485/2023/" ;
-    :volumeNumber "XLVIII-M-2-2023" .
 
 <https://micheler77.github.io/publications-kg/publication/2024_Cappuccino_HBIMCatena> a :Chapter ;
     kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/architectural> ;

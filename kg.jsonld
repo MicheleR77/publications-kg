@@ -13233,7 +13233,7 @@
      "@id": "publication/2025_Spallone_CarignanoStaircase"
     }
    ],
-   "kg:score": 0.641,
+   "kg:score": 0.642,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -13281,7 +13281,7 @@
      "@id": "publication/2023_Russo_CanossaFORTMED"
     }
    ],
-   "kg:score": 0.418,
+   "kg:score": 0.417,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -13297,7 +13297,7 @@
      "@id": "publication/2022_Russo_CanossaCastle"
     }
    ],
-   "kg:score": 0.437,
+   "kg:score": 0.438,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -13313,7 +13313,7 @@
      "@id": "publication/2024_Ippoliti_VisualLanguage"
     }
    ],
-   "kg:score": 0.324,
+   "kg:score": 0.326,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -13377,7 +13377,7 @@
      "@id": "publication/2022_Russo_SpaceGrid3DArch"
     }
    ],
-   "kg:score": 0.339,
+   "kg:score": 0.338,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -13393,7 +13393,7 @@
      "@id": "publication/2018_Russo_UAVFacades"
     }
    ],
-   "kg:score": 0.273,
+   "kg:score": 0.272,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -13409,7 +13409,7 @@
      "@id": "publication/2023_Cavallari_StreetARt"
     }
    ],
-   "kg:score": 0.417,
+   "kg:score": 0.418,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -13457,7 +13457,7 @@
      "@id": "publication/2023_Russo_AugmentedGeometry"
     }
    ],
-   "kg:score": 0.329,
+   "kg:score": 0.331,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -13473,7 +13473,7 @@
      "@id": "publication/2020_Teruggi_MachineLearningENG"
     }
    ],
-   "kg:score": 0.614,
+   "kg:score": 0.612,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -13489,7 +13489,7 @@
      "@id": "publication/2021_Russo_MachineLearningCH"
     }
    ],
-   "kg:score": 0.5,
+   "kg:score": 0.497,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -13521,7 +13521,7 @@
      "@id": "publication/2025_Spallone_CarignanoStaircase"
     }
    ],
-   "kg:score": 0.289,
+   "kg:score": 0.29,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -13553,7 +13553,7 @@
      "@id": "publication/2018_Carnevali_CloseRangeUAV"
     }
    ],
-   "kg:score": 0.537,
+   "kg:score": 0.536,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -13585,7 +13585,7 @@
      "@id": "publication/2013_Russo_Rinascita"
     }
    ],
-   "kg:score": 0.385,
+   "kg:score": 0.387,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -13617,7 +13617,7 @@
      "@id": "publication/2012_Russo_LaserFotogrammetria"
     }
    ],
-   "kg:score": 0.258,
+   "kg:score": 0.261,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -13633,7 +13633,7 @@
      "@id": "publication/2013_Guidi_HinduTemplesEVA"
     }
    ],
-   "kg:score": 0.542,
+   "kg:score": 0.543,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -13681,7 +13681,7 @@
      "@id": "publication/2011_Russo_Realitybased"
     }
    ],
-   "kg:score": 0.351,
+   "kg:score": 0.353,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -13713,7 +13713,7 @@
      "@id": "publication/2016_Russo_FacciateComplesse"
     }
    ],
-   "kg:score": 0.309,
+   "kg:score": 0.313,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -13729,7 +13729,7 @@
      "@id": "publication/2014_Russo_AbbaziaPomposaUID"
     }
    ],
-   "kg:score": 0.404,
+   "kg:score": 0.406,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -13745,7 +13745,7 @@
      "@id": "publication/2019_Russo_MobilePhoneImaging"
     }
    ],
-   "kg:score": 0.28,
+   "kg:score": 0.279,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -13761,7 +13761,7 @@
      "@id": "publication/2012_Guidi_GGroupMyson"
     }
    ],
-   "kg:score": 0.431,
+   "kg:score": 0.432,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -13777,7 +13777,7 @@
      "@id": "publication/2013_Guidi_HinduTemplesEVA"
     }
    ],
-   "kg:score": 0.318,
+   "kg:score": 0.321,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -13793,7 +13793,7 @@
      "@id": "publication/2013_Guidi_DigitalReconstruction3DArch"
     }
    ],
-   "kg:score": 0.346,
+   "kg:score": 0.349,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -13809,7 +13809,7 @@
      "@id": "publication/2012_Guidi_ChamArchitecture"
     }
    ],
-   "kg:score": 0.461,
+   "kg:score": 0.463,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -13825,7 +13825,7 @@
      "@id": "publication/2011_Guidi_Diachronic3DArch"
     }
    ],
-   "kg:score": 0.278,
+   "kg:score": 0.281,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -13841,7 +13841,7 @@
      "@id": "publication/2012_Russo_LaserFotogrammetria"
     }
    ],
-   "kg:score": 0.554,
+   "kg:score": 0.551,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -13873,7 +13873,7 @@
      "@id": "publication/2025_Spallone_CarignanoAccessibility"
     }
    ],
-   "kg:score": 0.256,
+   "kg:score": 0.255,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -13889,7 +13889,7 @@
      "@id": "publication/2011_Russo_IntegratedCH"
     }
    ],
-   "kg:score": 0.263,
+   "kg:score": 0.262,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -13905,7 +13905,7 @@
      "@id": "publication/2011_Guidi_LowCostTOF"
     }
    ],
-   "kg:score": 0.519,
+   "kg:score": 0.52,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -13953,7 +13953,7 @@
      "@id": "publication/2009_Guidi_ResolutionCharacterization"
     }
    ],
-   "kg:score": 0.472,
+   "kg:score": 0.473,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14001,7 +14001,7 @@
      "@id": "publication/2011_Russo_IntegratedCH"
     }
    ],
-   "kg:score": 0.461,
+   "kg:score": 0.46,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14017,7 +14017,7 @@
      "@id": "publication/2011_Guidi_Diachronic3DArch"
     }
    ],
-   "kg:score": 0.423,
+   "kg:score": 0.422,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14033,7 +14033,7 @@
      "@id": "publication/2012_Russo_LaserFotogrammetria"
     }
    ],
-   "kg:score": 0.253,
+   "kg:score": 0.256,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14097,7 +14097,7 @@
      "@id": "publication/2007_Guidi_PlasticoDigitale"
     }
    ],
-   "kg:score": 0.263,
+   "kg:score": 0.264,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14113,7 +14113,7 @@
      "@id": "publication/2007_Guidi_PlasticoDigitale"
     }
    ],
-   "kg:score": 0.262,
+   "kg:score": 0.263,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14129,7 +14129,7 @@
      "@id": "publication/2006_Guidi_DigitizationCityModels"
     }
    ],
-   "kg:score": 0.275,
+   "kg:score": 0.277,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14145,7 +14145,7 @@
      "@id": "publication/2005_Guidi_PlasticoRoma3DIM"
     }
    ],
-   "kg:score": 0.258,
+   "kg:score": 0.26,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14177,7 +14177,7 @@
      "@id": "publication/2012_Russo_IntegratedReverse"
     }
    ],
-   "kg:score": 0.262,
+   "kg:score": 0.261,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14209,7 +14209,7 @@
      "@id": "publication/2010_Guidi_AcquisizioneModellazione"
     }
    ],
-   "kg:score": 0.254,
+   "kg:score": 0.255,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14225,7 +14225,7 @@
      "@id": "publication/2017_Russo_NavaleModeling"
     }
    ],
-   "kg:score": 0.289,
+   "kg:score": 0.288,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14289,7 +14289,7 @@
      "@id": "publication/2005_Guidi_PlasticoRomaGrosseto"
     }
    ],
-   "kg:score": 0.265,
+   "kg:score": 0.268,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14321,7 +14321,7 @@
      "@id": "publication/2019_Russo_CurveGenerative"
     }
    ],
-   "kg:score": 0.302,
+   "kg:score": 0.301,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14337,7 +14337,7 @@
      "@id": "publication/2017_Russo_NavaleModeling"
     }
    ],
-   "kg:score": 0.316,
+   "kg:score": 0.314,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14401,7 +14401,7 @@
      "@id": "publication/2002_Alessandri_Tecniche"
     }
    ],
-   "kg:score": 0.505,
+   "kg:score": 0.506,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14417,7 +14417,7 @@
      "@id": "publication/2005_Giunchi_TraviComposteFerraraRinasc"
     }
    ],
-   "kg:score": 0.476,
+   "kg:score": 0.478,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14433,7 +14433,7 @@
      "@id": "publication/2004_Alessandri_HighTechnologyTimber"
     }
    ],
-   "kg:score": 0.297,
+   "kg:score": 0.298,
    "kg:basis": "reviewed",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14449,7 +14449,7 @@
      "@id": "publication/2003_Alessandri_WoodenCompositeBeams"
     }
    ],
-   "kg:score": 0.283,
+   "kg:score": 0.276,
    "kg:basis": "reviewed",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14465,7 +14465,7 @@
      "@id": "publication/2005_Giunchi_TraviComposteFerraraRinasc"
     }
    ],
-   "kg:score": 0.545,
+   "kg:score": 0.547,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14497,7 +14497,7 @@
      "@id": "publication/2003_Alessandri_WoodenCompositeBeams"
     }
    ],
-   "kg:score": 0.27,
+   "kg:score": 0.268,
    "kg:basis": "reviewed",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14529,7 +14529,7 @@
      "@id": "publication/2026_Giordano_RepresentationBoundaries"
     }
    ],
-   "kg:score": 0.263,
+   "kg:score": 0.262,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14545,7 +14545,7 @@
      "@id": "publication/2025_Flenghi_OrdiniNeurali"
     }
    ],
-   "kg:score": 0.396,
+   "kg:score": 0.395,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14577,7 +14577,7 @@
      "@id": "publication/2026_Russo_BastionSurvey"
     }
    ],
-   "kg:score": 0.355,
+   "kg:score": 0.354,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14609,7 +14609,7 @@
      "@id": "publication/2023_Ippoliti_EsquilineRome"
     }
    ],
-   "kg:score": 0.392,
+   "kg:score": 0.393,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14641,7 +14641,7 @@
      "@id": "publication/2022_Russo_CanossaCastle"
     }
    ],
-   "kg:score": 0.336,
+   "kg:score": 0.335,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14657,7 +14657,7 @@
      "@id": "publication/2023_Ippoliti_EsquilineRome"
     }
    ],
-   "kg:score": 0.369,
+   "kg:score": 0.37,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14705,7 +14705,7 @@
      "@id": "publication/2023_Russo_AugmentedGeometry"
     }
    ],
-   "kg:score": 0.286,
+   "kg:score": 0.287,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14737,7 +14737,7 @@
      "@id": "publication/2023_Russo_AugmentedGeometry"
     }
    ],
-   "kg:score": 0.292,
+   "kg:score": 0.293,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14769,7 +14769,7 @@
      "@id": "publication/2020_Giugliano_DiachronicEGA"
     }
    ],
-   "kg:score": 0.856,
+   "kg:score": 0.857,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14785,7 +14785,7 @@
      "@id": "publication/2018_Russo_PalazzoVerginese"
     }
    ],
-   "kg:score": 0.279,
+   "kg:score": 0.28,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14833,7 +14833,7 @@
      "@id": "publication/2012_Russo_IntegratedReverse"
     }
    ],
-   "kg:score": 0.304,
+   "kg:score": 0.303,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14865,7 +14865,7 @@
      "@id": "publication/2013_Guidi_QuickTexturedMesh"
     }
    ],
-   "kg:score": 0.345,
+   "kg:score": 0.346,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14897,7 +14897,7 @@
      "@id": "publication/2013_Guidi_HinduTemplesEVA"
     }
    ],
-   "kg:score": 0.395,
+   "kg:score": 0.396,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14913,7 +14913,7 @@
      "@id": "publication/2013_Guidi_DigitalReconstruction3DArch"
     }
    ],
-   "kg:score": 0.569,
+   "kg:score": 0.568,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14945,7 +14945,7 @@
      "@id": "publication/2013_Russo_RappresentazioneIbrida"
     }
    ],
-   "kg:score": 0.253,
+   "kg:score": 0.256,
    "kg:basis": "reviewed",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14961,7 +14961,7 @@
      "@id": "publication/2010_Guidi_AcquisizioneModellazione"
     }
    ],
-   "kg:score": 0.264,
+   "kg:score": 0.262,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -14977,7 +14977,7 @@
      "@id": "publication/2022_Russo_SpaceGrid3DArch"
     }
    ],
-   "kg:score": 0.259,
+   "kg:score": 0.26,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15009,7 +15009,7 @@
      "@id": "publication/2007_Russo_LowCostScanners"
     }
    ],
-   "kg:score": 0.267,
+   "kg:score": 0.268,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15073,7 +15073,7 @@
      "@id": "publication/2009_Guidi_RangeSensorsMarble"
     }
    ],
-   "kg:score": 0.283,
+   "kg:score": 0.284,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15089,7 +15089,7 @@
      "@id": "publication/2011_Russo_ReverseModelingStorica"
     }
    ],
-   "kg:score": 0.382,
+   "kg:score": 0.381,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15105,7 +15105,7 @@
      "@id": "publication/2018_Russo_VillaVerginese"
     }
    ],
-   "kg:score": 0.261,
+   "kg:score": 0.265,
    "kg:basis": "reviewed",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15137,7 +15137,7 @@
      "@id": "publication/2003_Alessandri_WoodenCompositeBeams"
     }
    ],
-   "kg:score": 0.283,
+   "kg:score": 0.277,
    "kg:basis": "reviewed",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15153,7 +15153,7 @@
      "@id": "publication/2011_Russo_IntegrazioneIndustrialDesign"
     }
    ],
-   "kg:score": 0.389,
+   "kg:score": 0.392,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15169,7 +15169,7 @@
      "@id": "publication/2025_Russo_AlessandriaLuccaFORTMED"
     }
    ],
-   "kg:score": 0.325,
+   "kg:score": 0.324,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15185,7 +15185,7 @@
      "@id": "publication/2024_Vitali_BastionSanMaurizio"
     }
    ],
-   "kg:score": 0.339,
+   "kg:score": 0.338,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15201,7 +15201,7 @@
      "@id": "publication/2024_Russo_SantaCaterinaVerona"
     }
    ],
-   "kg:score": 0.401,
+   "kg:score": 0.402,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15217,7 +15217,7 @@
      "@id": "publication/2014_Russo_IntegrationRangeBased"
     }
    ],
-   "kg:score": 0.299,
+   "kg:score": 0.298,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15233,7 +15233,7 @@
      "@id": "publication/2023_Spallone_PiffettiCIPA"
     }
    ],
-   "kg:score": 0.776,
+   "kg:score": 0.777,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15249,7 +15249,7 @@
      "@id": "publication/2023_Russo_PiffettiAcquisition"
     }
    ],
-   "kg:score": 0.282,
+   "kg:score": 0.283,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15281,7 +15281,23 @@
      "@id": "publication/2026_Spallone_VirtualTourCarignano"
     }
    ],
-   "kg:score": 0.303,
+   "kg:score": 0.319,
+   "kg:basis": "shared keywords",
+   "kg:status": "inferred",
+   "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
+  },
+  {
+   "@id": "affinity/2025_Russo_AIPhotogrammetry--2027_Russo_AdaptivePhotogrammetryDAACH",
+   "@type": "kg:TextualAffinity",
+   "kg:between": [
+    {
+     "@id": "publication/2025_Russo_AIPhotogrammetry"
+    },
+    {
+     "@id": "publication/2027_Russo_AdaptivePhotogrammetryDAACH"
+    }
+   ],
+   "kg:score": 0.363,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15297,7 +15313,7 @@
      "@id": "publication/2024_Russo_SantaCaterinaVerona"
     }
    ],
-   "kg:score": 0.251,
+   "kg:score": 0.252,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15361,7 +15377,7 @@
      "@id": "publication/2021_Russo_AnamorphicWater"
     }
    ],
-   "kg:score": 0.279,
+   "kg:score": 0.277,
    "kg:basis": "reviewed",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15393,7 +15409,7 @@
      "@id": "publication/2010_Guidi_RilievoScafi"
     }
    ],
-   "kg:score": 0.257,
+   "kg:score": 0.258,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15425,7 +15441,7 @@
      "@id": "publication/2023_Russo_CanossaFORTMED"
     }
    ],
-   "kg:score": 0.259,
+   "kg:score": 0.26,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15441,7 +15457,7 @@
      "@id": "publication/2017_Carpiceci_PedestrianCyclistic"
     }
    ],
-   "kg:score": 0.346,
+   "kg:score": 0.347,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15457,23 +15473,7 @@
      "@id": "publication/2023_Russo_PiffettiAcquisition"
     }
    ],
-   "kg:score": 0.296,
-   "kg:basis": "shared keywords",
-   "kg:status": "inferred",
-   "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
-  },
-  {
-   "@id": "affinity/2023_Spallone_PiffettiCIPA--2026_Spallone_VirtualTourCarignano",
-   "@type": "kg:TextualAffinity",
-   "kg:between": [
-    {
-     "@id": "publication/2023_Spallone_PiffettiCIPA"
-    },
-    {
-     "@id": "publication/2026_Spallone_VirtualTourCarignano"
-    }
-   ],
-   "kg:score": 0.252,
+   "kg:score": 0.297,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15489,7 +15489,7 @@
      "@id": "publication/2022_Russo_CanossaCastle"
     }
    ],
-   "kg:score": 0.624,
+   "kg:score": 0.623,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15521,7 +15521,7 @@
      "@id": "publication/2023_Russo_AugmentedGeometry"
     }
    ],
-   "kg:score": 0.35,
+   "kg:score": 0.351,
    "kg:basis": "reviewed",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15553,7 +15553,7 @@
      "@id": "publication/2020_Carnevali_MongeAR"
     }
    ],
-   "kg:score": 0.32,
+   "kg:score": 0.321,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15569,7 +15569,7 @@
      "@id": "publication/2019_Russo_ParametricSurfaces3DArch"
     }
    ],
-   "kg:score": 0.37,
+   "kg:score": 0.372,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15601,7 +15601,7 @@
      "@id": "publication/2006_Brevi_SalaCariatidi"
     }
    ],
-   "kg:score": 0.28,
+   "kg:score": 0.282,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15617,7 +15617,7 @@
      "@id": "publication/2005_Gaiani_SalaCariatidi3DArch"
     }
    ],
-   "kg:score": 0.283,
+   "kg:score": 0.284,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15697,7 +15697,7 @@
      "@id": "publication/2011_Russo_ReverseModelingStorica"
     }
    ],
-   "kg:score": 0.434,
+   "kg:score": 0.431,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15713,7 +15713,7 @@
      "@id": "publication/2017_Carpiceci_PedestrianCyclistic"
     }
    ],
-   "kg:score": 0.25,
+   "kg:score": 0.251,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15729,7 +15729,7 @@
      "@id": "publication/2017_Russo_NavaleModeling"
     }
    ],
-   "kg:score": 0.321,
+   "kg:score": 0.319,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15745,7 +15745,7 @@
      "@id": "publication/2007_Russo_LowCostScanners"
     }
    ],
-   "kg:score": 0.272,
+   "kg:score": 0.271,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15761,7 +15761,7 @@
      "@id": "publication/2011_Russo_IntegrazioneIndustrialDesign"
     }
    ],
-   "kg:score": 0.355,
+   "kg:score": 0.359,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15777,7 +15777,7 @@
      "@id": "publication/2005_Guidi_BoatHullModeling"
     }
    ],
-   "kg:score": 0.267,
+   "kg:score": 0.268,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15793,7 +15793,7 @@
      "@id": "publication/2016_Russo_FacciateComplesse"
     }
    ],
-   "kg:score": 0.251,
+   "kg:score": 0.252,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15825,7 +15825,7 @@
      "@id": "publication/2013_Manferdini_MultiScalar3D"
     }
    ],
-   "kg:score": 0.375,
+   "kg:score": 0.373,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15841,7 +15841,7 @@
      "@id": "publication/2013_Guidi_DigitizingMuseum"
     }
    ],
-   "kg:score": 0.298,
+   "kg:score": 0.297,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15905,7 +15905,7 @@
      "@id": "publication/2012_Guidi_ChamArchitecture"
     }
    ],
-   "kg:score": 0.4,
+   "kg:score": 0.402,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15937,7 +15937,7 @@
      "@id": "publication/2011_Russo_IntegrazioneIndustrialDesign"
     }
    ],
-   "kg:score": 0.339,
+   "kg:score": 0.341,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15953,7 +15953,7 @@
      "@id": "publication/2011_Russo_IntegratedCH"
     }
    ],
-   "kg:score": 0.364,
+   "kg:score": 0.367,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15969,7 +15969,7 @@
      "@id": "publication/2011_Guidi_Diachronic3DArch"
     }
    ],
-   "kg:score": 0.322,
+   "kg:score": 0.326,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -15985,7 +15985,7 @@
      "@id": "publication/2011_Guidi_Diachronic3DArch"
     }
    ],
-   "kg:score": 0.676,
+   "kg:score": 0.675,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -16001,7 +16001,7 @@
      "@id": "publication/2009_Guidi_RangeSensorsMarble"
     }
    ],
-   "kg:score": 0.295,
+   "kg:score": 0.296,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -16049,7 +16049,7 @@
      "@id": "publication/2007_Russo_LowCostScanners"
     }
    ],
-   "kg:score": 0.589,
+   "kg:score": 0.59,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -16065,7 +16065,7 @@
      "@id": "publication/2005_Guidi_BoatHullModeling"
     }
    ],
-   "kg:score": 0.285,
+   "kg:score": 0.286,
    "kg:basis": "reviewed",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -16113,7 +16113,7 @@
      "@id": "publication/2008_Guidi_LargeComplexSite"
     }
    ],
-   "kg:score": 0.819,
+   "kg:score": 0.818,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -16177,7 +16177,7 @@
      "@id": "publication/2007_Russo_LowCostScanners"
     }
    ],
-   "kg:score": 0.565,
+   "kg:score": 0.566,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -16209,7 +16209,7 @@
      "@id": "publication/2007_Guidi_PlasticoDigitale"
     }
    ],
-   "kg:score": 0.251,
+   "kg:score": 0.253,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -16225,7 +16225,7 @@
      "@id": "publication/2006_Guidi_DigitizationCityModels"
     }
    ],
-   "kg:score": 0.453,
+   "kg:score": 0.451,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -16241,7 +16241,7 @@
      "@id": "publication/2005_Guidi_PlasticoRomaGrosseto"
     }
    ],
-   "kg:score": 0.324,
+   "kg:score": 0.326,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -16273,7 +16273,7 @@
      "@id": "publication/2005_Guidi_PlasticoRomaMIDECH"
     }
    ],
-   "kg:score": 0.369,
+   "kg:score": 0.368,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -16289,7 +16289,7 @@
      "@id": "publication/2005_Guidi_VirtualizingAncientRome"
     }
    ],
-   "kg:score": 0.3,
+   "kg:score": 0.302,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -16321,7 +16321,7 @@
      "@id": "publication/2005_Guidi_PlasticoRoma3DIM"
     }
    ],
-   "kg:score": 0.402,
+   "kg:score": 0.403,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -16337,7 +16337,7 @@
      "@id": "publication/2005_Guidi_PlasticoRomaMIDECH"
     }
    ],
-   "kg:score": 0.4,
+   "kg:score": 0.401,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -16353,7 +16353,7 @@
      "@id": "publication/2005_Guidi_VirtualizingAncientRome"
     }
    ],
-   "kg:score": 0.372,
+   "kg:score": 0.374,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -16369,7 +16369,7 @@
      "@id": "publication/2005_Gaiani_SalaCariatidi3DArch"
     }
    ],
-   "kg:score": 0.486,
+   "kg:score": 0.487,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -16385,7 +16385,7 @@
      "@id": "publication/2005_Guidi_PlasticoRoma3DIM"
     }
    ],
-   "kg:score": 0.623,
+   "kg:score": 0.626,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -16401,7 +16401,7 @@
      "@id": "publication/2005_Guidi_PlasticoRomaMIDECH"
     }
    ],
-   "kg:score": 0.576,
+   "kg:score": 0.577,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -16417,7 +16417,7 @@
      "@id": "publication/2005_Guidi_VirtualizingAncientRome"
     }
    ],
-   "kg:score": 0.276,
+   "kg:score": 0.28,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -16449,7 +16449,7 @@
      "@id": "publication/2005_Guidi_VirtualizingAncientRome"
     }
    ],
-   "kg:score": 0.383,
+   "kg:score": 0.384,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -16465,7 +16465,7 @@
      "@id": "publication/2005_Guidi_VirtualizingAncientRome"
     }
    ],
-   "kg:score": 0.327,
+   "kg:score": 0.328,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
@@ -16481,7 +16481,23 @@
      "@id": "publication/2003_Alessandri_WoodenCompositeBeams"
     }
    ],
-   "kg:score": 0.74,
+   "kg:score": 0.737,
+   "kg:basis": "shared keywords",
+   "kg:status": "inferred",
+   "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
+  },
+  {
+   "@id": "affinity/2026_Russo_CulturalOverfitting--2026_Russo_RilievoAlgoritmico",
+   "@type": "kg:TextualAffinity",
+   "kg:between": [
+    {
+     "@id": "publication/2026_Russo_CulturalOverfitting"
+    },
+    {
+     "@id": "publication/2026_Russo_RilievoAlgoritmico"
+    }
+   ],
+   "kg:score": 0.394,
    "kg:basis": "shared keywords",
    "kg:status": "inferred",
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"

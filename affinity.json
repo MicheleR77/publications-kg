@@ -6,7 +6,7 @@
   {
    "a": "2026_Russo_PalazzoCarignano",
    "b": "2025_Spallone_CarignanoStaircase",
-   "score": 0.641,
+   "score": 0.642,
    "basis": "shared keywords"
   },
   {
@@ -24,19 +24,19 @@
   {
    "a": "2023_Russo_CanossaBIM",
    "b": "2023_Russo_CanossaFORTMED",
-   "score": 0.418,
+   "score": 0.417,
    "basis": "shared keywords"
   },
   {
    "a": "2023_Russo_CanossaBIM",
    "b": "2022_Russo_CanossaCastle",
-   "score": 0.437,
+   "score": 0.438,
    "basis": "shared keywords"
   },
   {
    "a": "2023_Ippoliti_VisualStorytelling",
    "b": "2024_Ippoliti_VisualLanguage",
-   "score": 0.324,
+   "score": 0.326,
    "basis": "shared keywords"
   },
   {
@@ -60,19 +60,19 @@
   {
    "a": "2023_Billi_MachineLearning",
    "b": "2022_Russo_SpaceGrid3DArch",
-   "score": 0.339,
+   "score": 0.338,
    "basis": "shared keywords"
   },
   {
    "a": "2022_Russo_CanossaUAV",
    "b": "2018_Russo_UAVFacades",
-   "score": 0.273,
+   "score": 0.272,
    "basis": "shared keywords"
   },
   {
    "a": "2021_Russo_AugmentedReality",
    "b": "2023_Cavallari_StreetARt",
-   "score": 0.417,
+   "score": 0.418,
    "basis": "shared keywords"
   },
   {
@@ -90,19 +90,19 @@
   {
    "a": "2021_Russo_AugmentedReality",
    "b": "2023_Russo_AugmentedGeometry",
-   "score": 0.329,
+   "score": 0.331,
    "basis": "shared keywords"
   },
   {
    "a": "2020_Grilli_MachineLearningITA",
    "b": "2020_Teruggi_MachineLearningENG",
-   "score": 0.614,
+   "score": 0.612,
    "basis": "shared keywords"
   },
   {
    "a": "2020_Grilli_MachineLearningITA",
    "b": "2021_Russo_MachineLearningCH",
-   "score": 0.5,
+   "score": 0.497,
    "basis": "shared keywords"
   },
   {
@@ -114,7 +114,7 @@
   {
    "a": "2020_Russo_CameraGiove",
    "b": "2025_Spallone_CarignanoStaircase",
-   "score": 0.289,
+   "score": 0.29,
    "basis": "shared keywords"
   },
   {
@@ -126,7 +126,7 @@
   {
    "a": "2018_Russo_UAVFacades",
    "b": "2018_Carnevali_CloseRangeUAV",
-   "score": 0.537,
+   "score": 0.536,
    "basis": "shared keywords"
   },
   {
@@ -138,7 +138,7 @@
   {
    "a": "2014_Guidi_3DSurveyArchaeological",
    "b": "2013_Russo_Rinascita",
-   "score": 0.385,
+   "score": 0.387,
    "basis": "shared keywords"
   },
   {
@@ -150,13 +150,13 @@
   {
    "a": "2014_Guidi_3DSurveyArchaeological",
    "b": "2012_Russo_LaserFotogrammetria",
-   "score": 0.258,
+   "score": 0.261,
    "basis": "shared keywords"
   },
   {
    "a": "2014_Guidi_3DSurveyArchaeological",
    "b": "2013_Guidi_HinduTemplesEVA",
-   "score": 0.542,
+   "score": 0.543,
    "basis": "shared keywords"
   },
   {
@@ -174,7 +174,7 @@
   {
    "a": "2015_Manferdini_AbbaziaPomposa",
    "b": "2011_Russo_Realitybased",
-   "score": 0.351,
+   "score": 0.353,
    "basis": "shared keywords"
   },
   {
@@ -186,55 +186,55 @@
   {
    "a": "2015_Manferdini_AbbaziaPomposa",
    "b": "2016_Russo_FacciateComplesse",
-   "score": 0.309,
+   "score": 0.313,
    "basis": "shared keywords"
   },
   {
    "a": "2015_Manferdini_AbbaziaPomposa",
    "b": "2014_Russo_AbbaziaPomposaUID",
-   "score": 0.404,
+   "score": 0.406,
    "basis": "shared keywords"
   },
   {
    "a": "2013_Russo_Fotografia",
    "b": "2019_Russo_MobilePhoneImaging",
-   "score": 0.28,
+   "score": 0.279,
    "basis": "shared keywords"
   },
   {
    "a": "2013_Russo_Rinascita",
    "b": "2012_Guidi_GGroupMyson",
-   "score": 0.431,
+   "score": 0.432,
    "basis": "shared keywords"
   },
   {
    "a": "2013_Russo_Rinascita",
    "b": "2013_Guidi_HinduTemplesEVA",
-   "score": 0.318,
+   "score": 0.321,
    "basis": "shared keywords"
   },
   {
    "a": "2013_Russo_Rinascita",
    "b": "2013_Guidi_DigitalReconstruction3DArch",
-   "score": 0.346,
+   "score": 0.349,
    "basis": "shared keywords"
   },
   {
    "a": "2013_Russo_Rinascita",
    "b": "2012_Guidi_ChamArchitecture",
-   "score": 0.461,
+   "score": 0.463,
    "basis": "shared keywords"
   },
   {
    "a": "2013_Russo_Rinascita",
    "b": "2011_Guidi_Diachronic3DArch",
-   "score": 0.278,
+   "score": 0.281,
    "basis": "shared keywords"
   },
   {
    "a": "2011_Russo_Principali",
    "b": "2012_Russo_LaserFotogrammetria",
-   "score": 0.554,
+   "score": 0.551,
    "basis": "shared keywords"
   },
   {
@@ -246,19 +246,19 @@
   {
    "a": "2011_Russo_Realitybased",
    "b": "2025_Spallone_CarignanoAccessibility",
-   "score": 0.256,
+   "score": 0.255,
    "basis": "shared keywords"
   },
   {
    "a": "2011_Russo_Realitybased",
    "b": "2011_Russo_IntegratedCH",
-   "score": 0.263,
+   "score": 0.262,
    "basis": "shared keywords"
   },
   {
    "a": "2010_Guidi_Performance",
    "b": "2011_Guidi_LowCostTOF",
-   "score": 0.519,
+   "score": 0.52,
    "basis": "shared keywords"
   },
   {
@@ -276,7 +276,7 @@
   {
    "a": "2010_Guidi_Performance",
    "b": "2009_Guidi_ResolutionCharacterization",
-   "score": 0.472,
+   "score": 0.473,
    "basis": "shared keywords"
   },
   {
@@ -294,19 +294,19 @@
   {
    "a": "2009_Guidi_Diachronic",
    "b": "2011_Russo_IntegratedCH",
-   "score": 0.461,
+   "score": 0.46,
    "basis": "shared keywords"
   },
   {
    "a": "2009_Guidi_Diachronic",
    "b": "2011_Guidi_Diachronic3DArch",
-   "score": 0.423,
+   "score": 0.422,
    "basis": "shared keywords"
   },
   {
    "a": "2009_Guidi_Multiresolution",
    "b": "2012_Russo_LaserFotogrammetria",
-   "score": 0.253,
+   "score": 0.256,
    "basis": "shared keywords"
   },
   {
@@ -330,25 +330,25 @@
   {
    "a": "2009_Guidi_Multiresolution",
    "b": "2007_Guidi_PlasticoDigitale",
-   "score": 0.263,
+   "score": 0.264,
    "basis": "shared keywords"
   },
   {
    "a": "2008_Guidi_Virtualizing",
    "b": "2007_Guidi_PlasticoDigitale",
-   "score": 0.262,
+   "score": 0.263,
    "basis": "shared keywords"
   },
   {
    "a": "2008_Guidi_Virtualizing",
    "b": "2006_Guidi_DigitizationCityModels",
-   "score": 0.275,
+   "score": 0.277,
    "basis": "shared keywords"
   },
   {
    "a": "2008_Guidi_Virtualizing",
    "b": "2005_Guidi_PlasticoRoma3DIM",
-   "score": 0.258,
+   "score": 0.26,
    "basis": "shared keywords"
   },
   {
@@ -360,7 +360,7 @@
   {
    "a": "2007_Russo_Tecniche",
    "b": "2012_Russo_IntegratedReverse",
-   "score": 0.262,
+   "score": 0.261,
    "basis": "shared keywords"
   },
   {
@@ -372,13 +372,13 @@
   {
    "a": "2007_Russo_Tecniche",
    "b": "2010_Guidi_AcquisizioneModellazione",
-   "score": 0.254,
+   "score": 0.255,
    "basis": "shared keywords"
   },
   {
    "a": "2007_Russo_Tecniche",
    "b": "2017_Russo_NavaleModeling",
-   "score": 0.289,
+   "score": 0.288,
    "basis": "shared keywords"
   },
   {
@@ -402,7 +402,7 @@
   {
    "a": "2006_Guidi_Threedimensional",
    "b": "2005_Guidi_PlasticoRomaGrosseto",
-   "score": 0.265,
+   "score": 0.268,
    "basis": "shared keywords"
   },
   {
@@ -414,13 +414,13 @@
   {
    "a": "2005_Gaiani_Reverse",
    "b": "2019_Russo_CurveGenerative",
-   "score": 0.302,
+   "score": 0.301,
    "basis": "shared keywords"
   },
   {
    "a": "2005_Gaiani_Reverse",
    "b": "2017_Russo_NavaleModeling",
-   "score": 0.316,
+   "score": 0.314,
    "basis": "shared keywords"
   },
   {
@@ -444,31 +444,31 @@
   {
    "a": "2003_Alessandri_Prime",
    "b": "2002_Alessandri_Tecniche",
-   "score": 0.505,
+   "score": 0.506,
    "basis": "shared keywords"
   },
   {
    "a": "2003_Alessandri_Prime",
    "b": "2005_Giunchi_TraviComposteFerraraRinasc",
-   "score": 0.476,
+   "score": 0.478,
    "basis": "shared keywords"
   },
   {
    "a": "2003_Alessandri_Prime",
    "b": "2004_Alessandri_HighTechnologyTimber",
-   "score": 0.297,
+   "score": 0.298,
    "basis": "reviewed"
   },
   {
    "a": "2003_Alessandri_Prime",
    "b": "2003_Alessandri_WoodenCompositeBeams",
-   "score": 0.283,
+   "score": 0.276,
    "basis": "reviewed"
   },
   {
    "a": "2002_Alessandri_Tecniche",
    "b": "2005_Giunchi_TraviComposteFerraraRinasc",
-   "score": 0.545,
+   "score": 0.547,
    "basis": "shared keywords"
   },
   {
@@ -480,7 +480,7 @@
   {
    "a": "2002_Alessandri_Tecniche",
    "b": "2003_Alessandri_WoodenCompositeBeams",
-   "score": 0.27,
+   "score": 0.268,
    "basis": "reviewed"
   },
   {
@@ -492,13 +492,13 @@
   {
    "a": "2026_Robotti_PhotographyAI",
    "b": "2026_Giordano_RepresentationBoundaries",
-   "score": 0.263,
+   "score": 0.262,
    "basis": "shared keywords"
   },
   {
    "a": "2026_Robotti_PhotographyAI",
    "b": "2025_Flenghi_OrdiniNeurali",
-   "score": 0.396,
+   "score": 0.395,
    "basis": "shared keywords"
   },
   {
@@ -510,7 +510,7 @@
   {
    "a": "2025_Russo_MilitaryArchitecture",
    "b": "2026_Russo_BastionSurvey",
-   "score": 0.355,
+   "score": 0.354,
    "basis": "shared keywords"
   },
   {
@@ -522,7 +522,7 @@
   {
    "a": "2024_Ippoliti_VisualLanguage",
    "b": "2023_Ippoliti_EsquilineRome",
-   "score": 0.392,
+   "score": 0.393,
    "basis": "shared keywords"
   },
   {
@@ -534,13 +534,13 @@
   {
    "a": "2024_Cappuccino_HBIMCatena",
    "b": "2022_Russo_CanossaCastle",
-   "score": 0.336,
+   "score": 0.335,
    "basis": "shared keywords"
   },
   {
    "a": "2024_Flenghi_TalkingCities",
    "b": "2023_Ippoliti_EsquilineRome",
-   "score": 0.369,
+   "score": 0.37,
    "basis": "shared keywords"
   },
   {
@@ -558,7 +558,7 @@
   {
    "a": "2023_Cavallari_StreetARt",
    "b": "2023_Russo_AugmentedGeometry",
-   "score": 0.286,
+   "score": 0.287,
    "basis": "shared keywords"
   },
   {
@@ -570,7 +570,7 @@
   {
    "a": "2022_Cavallari_AugmentedStreetArt",
    "b": "2023_Russo_AugmentedGeometry",
-   "score": 0.292,
+   "score": 0.293,
    "basis": "shared keywords"
   },
   {
@@ -582,13 +582,13 @@
   {
    "a": "2020_Giugliano_PalazzettoBorghese",
    "b": "2020_Giugliano_DiachronicEGA",
-   "score": 0.856,
+   "score": 0.857,
    "basis": "shared keywords"
   },
   {
    "a": "2019_Russo_JardinesEste",
    "b": "2018_Russo_PalazzoVerginese",
-   "score": 0.279,
+   "score": 0.28,
    "basis": "shared keywords"
   },
   {
@@ -606,7 +606,7 @@
   {
    "a": "2019_Russo_CurveGenerative",
    "b": "2012_Russo_IntegratedReverse",
-   "score": 0.304,
+   "score": 0.303,
    "basis": "shared keywords"
   },
   {
@@ -618,7 +618,7 @@
   {
    "a": "2015_Guidi_MassiveDigitization",
    "b": "2013_Guidi_QuickTexturedMesh",
-   "score": 0.345,
+   "score": 0.346,
    "basis": "shared keywords"
   },
   {
@@ -630,13 +630,13 @@
   {
    "a": "2012_Guidi_GGroupMyson",
    "b": "2013_Guidi_HinduTemplesEVA",
-   "score": 0.395,
+   "score": 0.396,
    "basis": "shared keywords"
   },
   {
    "a": "2012_Guidi_GGroupMyson",
    "b": "2013_Guidi_DigitalReconstruction3DArch",
-   "score": 0.569,
+   "score": 0.568,
    "basis": "shared keywords"
   },
   {
@@ -648,19 +648,19 @@
   {
    "a": "2012_Russo_RappresentazioniComplesse",
    "b": "2013_Russo_RappresentazioneIbrida",
-   "score": 0.253,
+   "score": 0.256,
    "basis": "reviewed"
   },
   {
    "a": "2012_Russo_IntegratedReverse",
    "b": "2010_Guidi_AcquisizioneModellazione",
-   "score": 0.264,
+   "score": 0.262,
    "basis": "shared keywords"
   },
   {
    "a": "2012_Russo_IntegratedReverse",
    "b": "2022_Russo_SpaceGrid3DArch",
-   "score": 0.259,
+   "score": 0.26,
    "basis": "shared keywords"
   },
   {
@@ -672,7 +672,7 @@
   {
    "a": "2012_Russo_IntegratedReverse",
    "b": "2007_Russo_LowCostScanners",
-   "score": 0.267,
+   "score": 0.268,
    "basis": "shared keywords"
   },
   {
@@ -696,19 +696,19 @@
   {
    "a": "2012_Russo_LaserFotogrammetria",
    "b": "2009_Guidi_RangeSensorsMarble",
-   "score": 0.283,
+   "score": 0.284,
    "basis": "shared keywords"
   },
   {
    "a": "2006_Gaiani_MetodologieInnovative",
    "b": "2011_Russo_ReverseModelingStorica",
-   "score": 0.382,
+   "score": 0.381,
    "basis": "shared keywords"
   },
   {
    "a": "2005_Giunchi_TraviComposteFerraraRinasc",
    "b": "2018_Russo_VillaVerginese",
-   "score": 0.261,
+   "score": 0.265,
    "basis": "reviewed"
   },
   {
@@ -720,49 +720,49 @@
   {
    "a": "2005_Giunchi_TraviComposteFerraraRinasc",
    "b": "2003_Alessandri_WoodenCompositeBeams",
-   "score": 0.283,
+   "score": 0.277,
    "basis": "reviewed"
   },
   {
    "a": "2010_Guidi_AcquisizioneModellazione",
    "b": "2011_Russo_IntegrazioneIndustrialDesign",
-   "score": 0.389,
+   "score": 0.392,
    "basis": "shared keywords"
   },
   {
    "a": "2026_Russo_BastionSurvey",
    "b": "2025_Russo_AlessandriaLuccaFORTMED",
-   "score": 0.325,
+   "score": 0.324,
    "basis": "shared keywords"
   },
   {
    "a": "2026_Russo_BastionSurvey",
    "b": "2024_Vitali_BastionSanMaurizio",
-   "score": 0.339,
+   "score": 0.338,
    "basis": "shared keywords"
   },
   {
    "a": "2026_Ulivieri_VeronaScholl",
    "b": "2024_Russo_SantaCaterinaVerona",
-   "score": 0.401,
+   "score": 0.402,
    "basis": "shared keywords"
   },
   {
    "a": "2026_Russo_MultiLayered3DSurvey",
    "b": "2014_Russo_IntegrationRangeBased",
-   "score": 0.299,
+   "score": 0.298,
    "basis": "shared keywords"
   },
   {
    "a": "2025_Spallone_PiffettiLibrary",
    "b": "2023_Spallone_PiffettiCIPA",
-   "score": 0.776,
+   "score": 0.777,
    "basis": "shared keywords"
   },
   {
    "a": "2025_Spallone_PiffettiLibrary",
    "b": "2023_Russo_PiffettiAcquisition",
-   "score": 0.282,
+   "score": 0.283,
    "basis": "shared keywords"
   },
   {
@@ -774,13 +774,19 @@
   {
    "a": "2025_Spallone_CarignanoAccessibility",
    "b": "2026_Spallone_VirtualTourCarignano",
-   "score": 0.303,
+   "score": 0.319,
+   "basis": "shared keywords"
+  },
+  {
+   "a": "2025_Russo_AIPhotogrammetry",
+   "b": "2027_Russo_AdaptivePhotogrammetryDAACH",
+   "score": 0.363,
    "basis": "shared keywords"
   },
   {
    "a": "2025_Russo_AlessandriaLuccaFORTMED",
    "b": "2024_Russo_SantaCaterinaVerona",
-   "score": 0.251,
+   "score": 0.252,
    "basis": "shared keywords"
   },
   {
@@ -804,7 +810,7 @@
   {
    "a": "2024_Russo_AutoTagDetection",
    "b": "2021_Russo_AnamorphicWater",
-   "score": 0.279,
+   "score": 0.277,
    "basis": "reviewed"
   },
   {
@@ -816,7 +822,7 @@
   {
    "a": "2024_Ruggiero_HullSurvey",
    "b": "2010_Guidi_RilievoScafi",
-   "score": 0.257,
+   "score": 0.258,
    "basis": "shared keywords"
   },
   {
@@ -828,31 +834,25 @@
   {
    "a": "2024_Russo_SantaCaterinaVerona",
    "b": "2023_Russo_CanossaFORTMED",
-   "score": 0.259,
+   "score": 0.26,
    "basis": "shared keywords"
   },
   {
    "a": "2023_Ippoliti_EsquilineRome",
    "b": "2017_Carpiceci_PedestrianCyclistic",
-   "score": 0.346,
+   "score": 0.347,
    "basis": "shared keywords"
   },
   {
    "a": "2023_Spallone_PiffettiCIPA",
    "b": "2023_Russo_PiffettiAcquisition",
-   "score": 0.296,
-   "basis": "shared keywords"
-  },
-  {
-   "a": "2023_Spallone_PiffettiCIPA",
-   "b": "2026_Spallone_VirtualTourCarignano",
-   "score": 0.252,
+   "score": 0.297,
    "basis": "shared keywords"
   },
   {
    "a": "2023_Russo_CanossaFORTMED",
    "b": "2022_Russo_CanossaCastle",
-   "score": 0.624,
+   "score": 0.623,
    "basis": "shared keywords"
   },
   {
@@ -864,7 +864,7 @@
   {
    "a": "2023_Giordano_DigitalChallenges",
    "b": "2023_Russo_AugmentedGeometry",
-   "score": 0.35,
+   "score": 0.351,
    "basis": "reviewed"
   },
   {
@@ -876,13 +876,13 @@
   {
    "a": "2023_Russo_AugmentedGeometry",
    "b": "2020_Carnevali_MongeAR",
-   "score": 0.32,
+   "score": 0.321,
    "basis": "shared keywords"
   },
   {
    "a": "2023_Russo_AugmentedGeometry",
    "b": "2019_Russo_ParametricSurfaces3DArch",
-   "score": 0.37,
+   "score": 0.372,
    "basis": "shared keywords"
   },
   {
@@ -894,13 +894,13 @@
   {
    "a": "2022_Bevilacqua_3DReconVR",
    "b": "2006_Brevi_SalaCariatidi",
-   "score": 0.28,
+   "score": 0.282,
    "basis": "shared keywords"
   },
   {
    "a": "2022_Bevilacqua_3DReconVR",
    "b": "2005_Gaiani_SalaCariatidi3DArch",
-   "score": 0.283,
+   "score": 0.284,
    "basis": "shared keywords"
   },
   {
@@ -930,43 +930,43 @@
   {
    "a": "2019_Camagni_ReverseModeling3DArch",
    "b": "2011_Russo_ReverseModelingStorica",
-   "score": 0.434,
+   "score": 0.431,
    "basis": "shared keywords"
   },
   {
    "a": "2019_Carnevali_SphericalDrawing",
    "b": "2017_Carpiceci_PedestrianCyclistic",
-   "score": 0.25,
+   "score": 0.251,
    "basis": "shared keywords"
   },
   {
    "a": "2019_Russo_Fotomodellazione",
    "b": "2017_Russo_NavaleModeling",
-   "score": 0.321,
+   "score": 0.319,
    "basis": "shared keywords"
   },
   {
    "a": "2018_Carnevali_CloseRangeUAV",
    "b": "2007_Russo_LowCostScanners",
-   "score": 0.272,
+   "score": 0.271,
    "basis": "shared keywords"
   },
   {
    "a": "2017_Manferdini_AbbaziaPomposaCont",
    "b": "2011_Russo_IntegrazioneIndustrialDesign",
-   "score": 0.355,
+   "score": 0.359,
    "basis": "shared keywords"
   },
   {
    "a": "2017_Russo_NavaleModeling",
    "b": "2005_Guidi_BoatHullModeling",
-   "score": 0.267,
+   "score": 0.268,
    "basis": "shared keywords"
   },
   {
    "a": "2017_Russo_SanMaurelio",
    "b": "2016_Russo_FacciateComplesse",
-   "score": 0.251,
+   "score": 0.252,
    "basis": "shared keywords"
   },
   {
@@ -978,13 +978,13 @@
   {
    "a": "2014_Russo_IntegrationRangeBased",
    "b": "2013_Manferdini_MultiScalar3D",
-   "score": 0.375,
+   "score": 0.373,
    "basis": "shared keywords"
   },
   {
    "a": "2013_Guidi_QuickTexturedMesh",
    "b": "2013_Guidi_DigitizingMuseum",
-   "score": 0.298,
+   "score": 0.297,
    "basis": "shared keywords"
   },
   {
@@ -1008,7 +1008,7 @@
   {
    "a": "2013_Guidi_HinduTemplesEVA",
    "b": "2012_Guidi_ChamArchitecture",
-   "score": 0.4,
+   "score": 0.402,
    "basis": "shared keywords"
   },
   {
@@ -1020,31 +1020,31 @@
   {
    "a": "2011_Russo_RilievoStrumentale",
    "b": "2011_Russo_IntegrazioneIndustrialDesign",
-   "score": 0.339,
+   "score": 0.341,
    "basis": "shared keywords"
   },
   {
    "a": "2011_Russo_RoleDigitalModels",
    "b": "2011_Russo_IntegratedCH",
-   "score": 0.364,
+   "score": 0.367,
    "basis": "shared keywords"
   },
   {
    "a": "2011_Russo_RoleDigitalModels",
    "b": "2011_Guidi_Diachronic3DArch",
-   "score": 0.322,
+   "score": 0.326,
    "basis": "shared keywords"
   },
   {
    "a": "2011_Russo_IntegratedCH",
    "b": "2011_Guidi_Diachronic3DArch",
-   "score": 0.676,
+   "score": 0.675,
    "basis": "shared keywords"
   },
   {
    "a": "2011_Guidi_LowCostTOF",
    "b": "2009_Guidi_RangeSensorsMarble",
-   "score": 0.295,
+   "score": 0.296,
    "basis": "shared keywords"
   },
   {
@@ -1062,13 +1062,13 @@
   {
    "a": "2011_Guidi_LowCostTOF",
    "b": "2007_Russo_LowCostScanners",
-   "score": 0.589,
+   "score": 0.59,
    "basis": "shared keywords"
   },
   {
    "a": "2011_Guidi_LowCostTOF",
    "b": "2005_Guidi_BoatHullModeling",
-   "score": 0.285,
+   "score": 0.286,
    "basis": "reviewed"
   },
   {
@@ -1086,7 +1086,7 @@
   {
    "a": "2009_Guidi_PompeiiForumCAA",
    "b": "2008_Guidi_LargeComplexSite",
-   "score": 0.819,
+   "score": 0.818,
    "basis": "shared keywords"
   },
   {
@@ -1110,7 +1110,7 @@
   {
    "a": "2009_Guidi_ResolutionCharacterization",
    "b": "2007_Russo_LowCostScanners",
-   "score": 0.565,
+   "score": 0.566,
    "basis": "shared keywords"
   },
   {
@@ -1122,19 +1122,19 @@
   {
    "a": "2008_Guidi_LargeComplexSite",
    "b": "2007_Guidi_PlasticoDigitale",
-   "score": 0.251,
+   "score": 0.253,
    "basis": "shared keywords"
   },
   {
    "a": "2007_Guidi_PlasticoDigitale",
    "b": "2006_Guidi_DigitizationCityModels",
-   "score": 0.453,
+   "score": 0.451,
    "basis": "shared keywords"
   },
   {
    "a": "2007_Guidi_PlasticoDigitale",
    "b": "2005_Guidi_PlasticoRomaGrosseto",
-   "score": 0.324,
+   "score": 0.326,
    "basis": "shared keywords"
   },
   {
@@ -1146,13 +1146,13 @@
   {
    "a": "2007_Guidi_PlasticoDigitale",
    "b": "2005_Guidi_PlasticoRomaMIDECH",
-   "score": 0.369,
+   "score": 0.368,
    "basis": "shared keywords"
   },
   {
    "a": "2007_Guidi_PlasticoDigitale",
    "b": "2005_Guidi_VirtualizingAncientRome",
-   "score": 0.3,
+   "score": 0.302,
    "basis": "shared keywords"
   },
   {
@@ -1164,43 +1164,43 @@
   {
    "a": "2006_Guidi_DigitizationCityModels",
    "b": "2005_Guidi_PlasticoRoma3DIM",
-   "score": 0.402,
+   "score": 0.403,
    "basis": "shared keywords"
   },
   {
    "a": "2006_Guidi_DigitizationCityModels",
    "b": "2005_Guidi_PlasticoRomaMIDECH",
-   "score": 0.4,
+   "score": 0.401,
    "basis": "shared keywords"
   },
   {
    "a": "2006_Guidi_DigitizationCityModels",
    "b": "2005_Guidi_VirtualizingAncientRome",
-   "score": 0.372,
+   "score": 0.374,
    "basis": "shared keywords"
   },
   {
    "a": "2006_Brevi_SalaCariatidi",
    "b": "2005_Gaiani_SalaCariatidi3DArch",
-   "score": 0.486,
+   "score": 0.487,
    "basis": "shared keywords"
   },
   {
    "a": "2005_Guidi_PlasticoRomaGrosseto",
    "b": "2005_Guidi_PlasticoRoma3DIM",
-   "score": 0.623,
+   "score": 0.626,
    "basis": "shared keywords"
   },
   {
    "a": "2005_Guidi_PlasticoRomaGrosseto",
    "b": "2005_Guidi_PlasticoRomaMIDECH",
-   "score": 0.576,
+   "score": 0.577,
    "basis": "shared keywords"
   },
   {
    "a": "2005_Guidi_PlasticoRomaGrosseto",
    "b": "2005_Guidi_VirtualizingAncientRome",
-   "score": 0.276,
+   "score": 0.28,
    "basis": "shared keywords"
   },
   {
@@ -1212,19 +1212,25 @@
   {
    "a": "2005_Guidi_PlasticoRoma3DIM",
    "b": "2005_Guidi_VirtualizingAncientRome",
-   "score": 0.383,
+   "score": 0.384,
    "basis": "shared keywords"
   },
   {
    "a": "2005_Guidi_PlasticoRomaMIDECH",
    "b": "2005_Guidi_VirtualizingAncientRome",
-   "score": 0.327,
+   "score": 0.328,
    "basis": "shared keywords"
   },
   {
    "a": "2004_Alessandri_HighTechnologyTimber",
    "b": "2003_Alessandri_WoodenCompositeBeams",
-   "score": 0.74,
+   "score": 0.737,
+   "basis": "shared keywords"
+  },
+  {
+   "a": "2026_Russo_CulturalOverfitting",
+   "b": "2026_Russo_RilievoAlgoritmico",
+   "score": 0.394,
    "basis": "shared keywords"
   }
  ]
