@@ -14567,6 +14567,22 @@
    "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
   },
   {
+   "@id": "affinity/2026_Giordano_RepresentationBoundaries--2026_Russo_RilievoAlgoritmico",
+   "@type": "kg:TextualAffinity",
+   "kg:between": [
+    {
+     "@id": "publication/2026_Giordano_RepresentationBoundaries"
+    },
+    {
+     "@id": "publication/2026_Russo_RilievoAlgoritmico"
+    }
+   ],
+   "kg:score": 0.3,
+   "kg:basis": "reviewed",
+   "kg:status": "inferred",
+   "kg:method": "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25"
+  },
+  {
    "@id": "affinity/2025_Russo_MilitaryArchitecture--2026_Russo_BastionSurvey",
    "@type": "kg:TextualAffinity",
    "kg:between": [

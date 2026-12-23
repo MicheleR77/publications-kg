@@ -508,6 +508,12 @@
    "basis": "shared keywords"
   },
   {
+   "a": "2026_Giordano_RepresentationBoundaries",
+   "b": "2026_Russo_RilievoAlgoritmico",
+   "score": 0.3,
+   "basis": "reviewed"
+  },
+  {
    "a": "2025_Russo_MilitaryArchitecture",
    "b": "2026_Russo_BastionSurvey",
    "score": 0.354,

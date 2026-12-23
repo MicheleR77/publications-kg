@@ -1572,6 +1572,14 @@
     kg:score 4.17e-01 ;
     kg:status "inferred" .
 
+<https://micheler77.github.io/publications-kg/affinity/2026_Giordano_RepresentationBoundaries--2026_Russo_RilievoAlgoritmico> a kg:TextualAffinity ;
+    kg:basis "reviewed" ;
+    kg:between <https://micheler77.github.io/publications-kg/publication/2026_Giordano_RepresentationBoundaries>,
+        <https://micheler77.github.io/publications-kg/publication/2026_Russo_RilievoAlgoritmico> ;
+    kg:method "multilingual-e5-small (int8 ONNX), cosine similarity on title + abstract, threshold 0.25" ;
+    kg:score 3e-01 ;
+    kg:status "inferred" .
+
 <https://micheler77.github.io/publications-kg/affinity/2026_Robotti_PhotographyAI--2025_Flenghi_OrdiniNeurali> a kg:TextualAffinity ;
     kg:basis "shared keywords" ;
     kg:between <https://micheler77.github.io/publications-kg/publication/2025_Flenghi_OrdiniNeurali>,
@@ -3525,31 +3533,6 @@
     :url "https://doi.org/10.1007/s00004-026-00880-0" ;
     :volumeNumber "28" .
 
-<https://micheler77.github.io/publications-kg/publication/2026_Russo_RilievoAlgoritmico> a :ScholarlyArticle ;
-    kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/not-applicable> ;
-    kg:conference [ :location "Firenze, Tuscany, Italy" ;
-            :name "FORMA releviī" ;
-            :year "2026" ] ;
-    kg:irisCode "04b-079" ;
-    kg:irisTypology "04b Atto di convegno in volume" ;
-    kg:publicationType "Conference paper" ;
-    :about <https://micheler77.github.io/publications-kg/keyword/architectural-survey>,
-        <https://micheler77.github.io/publications-kg/keyword/cultural-overfitting>,
-        <https://micheler77.github.io/publications-kg/keyword/deep-learning>,
-        <https://micheler77.github.io/publications-kg/keyword/knowledge-graph>,
-        <https://micheler77.github.io/publications-kg/keyword/machine-learning>,
-        <https://micheler77.github.io/publications-kg/keyword/point-cloud-classification> ;
-    :author ( <https://micheler77.github.io/publications-kg/person/russo-michele> ) ;
-    :datePublished "2026" ;
-    :identifier "2026_Russo_RilievoAlgoritmico" ;
-    :inLanguage "ITA" ;
-    :isPartOf <https://micheler77.github.io/publications-kg/venue/forma-relevii-leredita-e-il-futuro-della-documentazione-del-patrimonio-tra-misur> ;
-    :isbn "9788892804661" ;
-    :name "Il rilievo algoritmico dell’architettura: automazione è conoscenza?" ;
-    :pagination "147-154" ;
-    :publisher "Edifir - Edizioni Firenze" ;
-    :sameAs "https://iris.uniroma1.it/handle/11573/1784903" .
-
 <https://micheler77.github.io/publications-kg/publication/2026_Spallone_VirtualTourCarignano> a :ScholarlyArticle ;
     kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/architectural> ;
     kg:conference [ :location "Berlin (CINIQ @ Fraunhofer HHI)" ;
@@ -4961,28 +4944,6 @@
         "https://iris.uniroma1.it/handle/11573/1757198" ;
     :url "https://books.ub.uni-heidelberg.de/arthistoricum/catalog/book/1568/chapter/24085" .
 
-<https://micheler77.github.io/publications-kg/publication/2026_Giordano_RepresentationBoundaries> a :Chapter ;
-    kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/not-applicable> ;
-    kg:irisCode "02a-033" ;
-    kg:irisTypology "02a Capitolo o Articolo" ;
-    kg:openAccess "no" ;
-    kg:publicationType "Book chapter" ;
-    :about <https://micheler77.github.io/publications-kg/keyword/augmented-reality>,
-        <https://micheler77.github.io/publications-kg/keyword/cultural-heritage>,
-        <https://micheler77.github.io/publications-kg/keyword/generative-ai> ;
-    :author ( <https://micheler77.github.io/publications-kg/person/giordano-andrea> <https://micheler77.github.io/publications-kg/person/russo-michele> <https://micheler77.github.io/publications-kg/person/spallone-roberta> ) ;
-    :datePublished "2026" ;
-    :identifier "2026_Giordano_RepresentationBoundaries" ;
-    :inLanguage "ENG" ;
-    :isPartOf <https://micheler77.github.io/publications-kg/venue/representation-across-boundaries-new-links-with-ai-ai-gen-and-xr-tools-for-cultu> ;
-    :isbn "9783032047113" ;
-    :name "Representation Across Boundaries: New Paradigms in the Age of AI and XR" ;
-    :pagination "3-13" ;
-    :publisher "Springer Nature" ;
-    :sameAs "https://doi.org/10.1007/978-3-032-04711-3_1",
-        "https://iris.uniroma1.it/handle/11573/1762093" ;
-    :url "https://doi.org/10.1007/978-3-032-04711-3_1" .
-
 <https://micheler77.github.io/publications-kg/publication/2026_Robotti_PhotographyAI> a :Chapter ;
     kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/not-applicable> ;
     kg:irisCode "02a-034" ;
@@ -5035,6 +4996,31 @@
         "https://iris.uniroma1.it/handle/11573/1762131" ;
     :url "https://isprs-archives.copernicus.org/articles/XLVIII-2-W12-2026/415/2026/" ;
     :volumeNumber "XLVIII-2/W12-2026" .
+
+<https://micheler77.github.io/publications-kg/publication/2026_Russo_RilievoAlgoritmico> a :ScholarlyArticle ;
+    kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/not-applicable> ;
+    kg:conference [ :location "Firenze, Tuscany, Italy" ;
+            :name "FORMA releviī" ;
+            :year "2026" ] ;
+    kg:irisCode "04b-079" ;
+    kg:irisTypology "04b Atto di convegno in volume" ;
+    kg:publicationType "Conference paper" ;
+    :about <https://micheler77.github.io/publications-kg/keyword/architectural-survey>,
+        <https://micheler77.github.io/publications-kg/keyword/cultural-overfitting>,
+        <https://micheler77.github.io/publications-kg/keyword/deep-learning>,
+        <https://micheler77.github.io/publications-kg/keyword/knowledge-graph>,
+        <https://micheler77.github.io/publications-kg/keyword/machine-learning>,
+        <https://micheler77.github.io/publications-kg/keyword/point-cloud-classification> ;
+    :author ( <https://micheler77.github.io/publications-kg/person/russo-michele> ) ;
+    :datePublished "2026" ;
+    :identifier "2026_Russo_RilievoAlgoritmico" ;
+    :inLanguage "ITA" ;
+    :isPartOf <https://micheler77.github.io/publications-kg/venue/forma-relevii-leredita-e-il-futuro-della-documentazione-del-patrimonio-tra-misur> ;
+    :isbn "9788892804661" ;
+    :name "Il rilievo algoritmico dell’architettura: automazione è conoscenza?" ;
+    :pagination "147-154" ;
+    :publisher "Edifir - Edizioni Firenze" ;
+    :sameAs "https://iris.uniroma1.it/handle/11573/1784903" .
 
 <https://micheler77.github.io/publications-kg/scale/territorial> a skos:Concept ;
     skos:definition "Regional or landscape scale" ;
@@ -5776,6 +5762,28 @@
     :pagination "95-100" ;
     :publisher "Kim Williams Books" ;
     :sameAs "https://iris.uniroma1.it/handle/11573/1746650" .
+
+<https://micheler77.github.io/publications-kg/publication/2026_Giordano_RepresentationBoundaries> a :Chapter ;
+    kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/not-applicable> ;
+    kg:irisCode "02a-033" ;
+    kg:irisTypology "02a Capitolo o Articolo" ;
+    kg:openAccess "no" ;
+    kg:publicationType "Book chapter" ;
+    :about <https://micheler77.github.io/publications-kg/keyword/augmented-reality>,
+        <https://micheler77.github.io/publications-kg/keyword/cultural-heritage>,
+        <https://micheler77.github.io/publications-kg/keyword/generative-ai> ;
+    :author ( <https://micheler77.github.io/publications-kg/person/giordano-andrea> <https://micheler77.github.io/publications-kg/person/russo-michele> <https://micheler77.github.io/publications-kg/person/spallone-roberta> ) ;
+    :datePublished "2026" ;
+    :identifier "2026_Giordano_RepresentationBoundaries" ;
+    :inLanguage "ENG" ;
+    :isPartOf <https://micheler77.github.io/publications-kg/venue/representation-across-boundaries-new-links-with-ai-ai-gen-and-xr-tools-for-cultu> ;
+    :isbn "9783032047113" ;
+    :name "Representation Across Boundaries: New Paradigms in the Age of AI and XR" ;
+    :pagination "3-13" ;
+    :publisher "Springer Nature" ;
+    :sameAs "https://doi.org/10.1007/978-3-032-04711-3_1",
+        "https://iris.uniroma1.it/handle/11573/1762093" ;
+    :url "https://doi.org/10.1007/978-3-032-04711-3_1" .
 
 <https://micheler77.github.io/publications-kg/publication/2026_Russo_BastionSurvey> a :ScholarlyArticle ;
     kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/architectural> ;
