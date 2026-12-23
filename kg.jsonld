@@ -12296,6 +12296,135 @@
    ]
   },
   {
+   "@id": "publication/2027_Russo_AdaptivePhotogrammetryDAACH",
+   "@type": "ScholarlyArticle",
+   "identifier": "2027_Russo_AdaptivePhotogrammetryDAACH",
+   "name": "Adaptive photogrammetry for heritage building documentation",
+   "datePublished": "2027",
+   "kg:publicationType": "Journal article",
+   "kg:irisCode": "01a-031",
+   "kg:irisTypology": "01a Articolo in rivista",
+   "author": {
+    "@list": [
+     {
+      "@id": "person/russo-michele"
+     },
+     {
+      "@id": "person/pupi-enrico"
+     },
+     {
+      "@id": "person/flenghi-giulia"
+     },
+     {
+      "@id": "person/spallone-roberta"
+     }
+    ]
+   },
+   "inLanguage": "ENG",
+   "pagination": "e00612 (pp. 1-13)",
+   "issn": "2212-0548",
+   "publisher": "Elsevier",
+   "url": "https://doi.org/10.1016/j.daach.2026.e00612",
+   "volumeNumber": "44",
+   "sameAs": [
+    "https://doi.org/10.1016/j.daach.2026.e00612",
+    "https://iris.uniroma1.it/handle/11573/1783982"
+   ],
+   "kg:openAccess": "no",
+   "kg:anvurScientificArea08": "yes",
+   "kg:anvurClassA": "yes",
+   "isPartOf": {
+    "@id": "venue/digital-applications-in-archaeology-and-cultural-heritage"
+   },
+   "about": [
+    {
+     "@id": "keyword/photogrammetry"
+    },
+    {
+     "@id": "keyword/artificial-intelligence"
+    },
+    {
+     "@id": "keyword/deep-learning"
+    },
+    {
+     "@id": "keyword/uav-survey"
+    },
+    {
+     "@id": "keyword/fortifications"
+    },
+    {
+     "@id": "keyword/hbim"
+    }
+   ],
+   "kg:caseStudyScale": [
+    {
+     "@id": "scale/architectural"
+    }
+   ],
+   "contentLocation": [
+    {
+     "@id": "place/lucca-tuscany-italy"
+    }
+   ]
+  },
+  {
+   "@id": "publication/2026_Russo_RilievoAlgoritmico",
+   "@type": "ScholarlyArticle",
+   "identifier": "2026_Russo_RilievoAlgoritmico",
+   "name": "Il rilievo algoritmico dell’architettura: automazione è conoscenza?",
+   "datePublished": "2026",
+   "kg:publicationType": "Conference paper",
+   "kg:irisCode": "04b-079",
+   "kg:irisTypology": "04b Atto di convegno in volume",
+   "author": {
+    "@list": [
+     {
+      "@id": "person/russo-michele"
+     }
+    ]
+   },
+   "inLanguage": "ITA",
+   "pagination": "147-154",
+   "isbn": "9788892804661",
+   "publisher": "Edifir - Edizioni Firenze",
+   "sameAs": [
+    "https://iris.uniroma1.it/handle/11573/1784903"
+   ],
+   "isPartOf": {
+    "@id": "venue/forma-relevii-leredita-e-il-futuro-della-documentazione-del-patrimonio-tra-misur"
+   },
+   "kg:conference": {
+    "name": "FORMA releviī",
+    "location": "Firenze, Tuscany, Italy",
+    "year": "2026"
+   },
+   "about": [
+    {
+     "@id": "keyword/architectural-survey"
+    },
+    {
+     "@id": "keyword/machine-learning"
+    },
+    {
+     "@id": "keyword/deep-learning"
+    },
+    {
+     "@id": "keyword/point-cloud-classification"
+    },
+    {
+     "@id": "keyword/knowledge-graph"
+    },
+    {
+     "@id": "keyword/cultural-overfitting"
+    }
+   ],
+   "kg:caseStudyScale": [
+    {
+     "@id": "scale/not-applicable"
+    }
+   ]
+  },
+  {
    "@id": "venue/nexus-network-journal",
    "@type": "Periodical",
    "name": "Nexus Network Journal"
@@ -12966,6 +13095,12 @@
    "@type": "Book",
    "name": "EVA Berlin 2026. Electronic Media and Visual Arts. Intelligence Space. Creativity in Dialogue with Technology. 29th Issue of the EVA Berlin Conference",
    "editor": "Lengyel, Dominik"
+  },
+  {
+   "@id": "venue/forma-relevii-leredita-e-il-futuro-della-documentazione-del-patrimonio-tra-misur",
+   "@type": "Book",
+   "name": "FORMA releviī. L’eredità e il futuro della documentazione del patrimonio tra misura, interpretazione e costruzione del sapere digitale",
+   "editor": "Parrinello, Sandro; Dell’Amico, Anna; Forfori, Maria Chiara"
   },
   {
    "@id": "place/turin-piedmont-italy",

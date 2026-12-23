@@ -2232,6 +2232,31 @@
     :url "https://doi.org/10.4995/vlc.2026.27391" ;
     :volumeNumber "13" .
 
+<https://micheler77.github.io/publications-kg/publication/2026_Russo_RilievoAlgoritmico> a :ScholarlyArticle ;
+    kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/not-applicable> ;
+    kg:conference [ :location "Firenze, Tuscany, Italy" ;
+            :name "FORMA releviī" ;
+            :year "2026" ] ;
+    kg:irisCode "04b-079" ;
+    kg:irisTypology "04b Atto di convegno in volume" ;
+    kg:publicationType "Conference paper" ;
+    :about <https://micheler77.github.io/publications-kg/keyword/architectural-survey>,
+        <https://micheler77.github.io/publications-kg/keyword/cultural-overfitting>,
+        <https://micheler77.github.io/publications-kg/keyword/deep-learning>,
+        <https://micheler77.github.io/publications-kg/keyword/knowledge-graph>,
+        <https://micheler77.github.io/publications-kg/keyword/machine-learning>,
+        <https://micheler77.github.io/publications-kg/keyword/point-cloud-classification> ;
+    :author ( <https://micheler77.github.io/publications-kg/person/russo-michele> ) ;
+    :datePublished "2026" ;
+    :identifier "2026_Russo_RilievoAlgoritmico" ;
+    :inLanguage "ITA" ;
+    :isPartOf <https://micheler77.github.io/publications-kg/venue/forma-relevii-leredita-e-il-futuro-della-documentazione-del-patrimonio-tra-misur> ;
+    :isbn "9788892804661" ;
+    :name "Il rilievo algoritmico dell’architettura: automazione è conoscenza?" ;
+    :pagination "147-154" ;
+    :publisher "Edifir - Edizioni Firenze" ;
+    :sameAs "https://iris.uniroma1.it/handle/11573/1784903" .
+
 <https://micheler77.github.io/publications-kg/publication/2026_Spallone_CarignanoHBIM> a :ScholarlyArticle ;
     kg:anvurClassA "yes" ;
     kg:anvurScientificArea08 "yes" ;
@@ -2263,6 +2288,35 @@
     :url "https://isprs-archives.copernicus.org/articles/XLVIII-2-W12-2026/455/2026/" ;
     :volumeNumber "XLVIII-2/W12-2026" .
 
+<https://micheler77.github.io/publications-kg/publication/2027_Russo_AdaptivePhotogrammetryDAACH> a :ScholarlyArticle ;
+    kg:anvurClassA "yes" ;
+    kg:anvurScientificArea08 "yes" ;
+    kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/architectural> ;
+    kg:irisCode "01a-031" ;
+    kg:irisTypology "01a Articolo in rivista" ;
+    kg:openAccess "no" ;
+    kg:publicationType "Journal article" ;
+    :about <https://micheler77.github.io/publications-kg/keyword/artificial-intelligence>,
+        <https://micheler77.github.io/publications-kg/keyword/deep-learning>,
+        <https://micheler77.github.io/publications-kg/keyword/fortifications>,
+        <https://micheler77.github.io/publications-kg/keyword/hbim>,
+        <https://micheler77.github.io/publications-kg/keyword/photogrammetry>,
+        <https://micheler77.github.io/publications-kg/keyword/uav-survey> ;
+    :author ( <https://micheler77.github.io/publications-kg/person/russo-michele> <https://micheler77.github.io/publications-kg/person/pupi-enrico> <https://micheler77.github.io/publications-kg/person/flenghi-giulia> <https://micheler77.github.io/publications-kg/person/spallone-roberta> ) ;
+    :contentLocation <https://micheler77.github.io/publications-kg/place/lucca-tuscany-italy> ;
+    :datePublished "2027" ;
+    :identifier "2027_Russo_AdaptivePhotogrammetryDAACH" ;
+    :inLanguage "ENG" ;
+    :isPartOf <https://micheler77.github.io/publications-kg/venue/digital-applications-in-archaeology-and-cultural-heritage> ;
+    :issn "2212-0548" ;
+    :name "Adaptive photogrammetry for heritage building documentation" ;
+    :pagination "e00612 (pp. 1-13)" ;
+    :publisher "Elsevier" ;
+    :sameAs "https://doi.org/10.1016/j.daach.2026.e00612",
+        "https://iris.uniroma1.it/handle/11573/1783982" ;
+    :url "https://doi.org/10.1016/j.daach.2026.e00612" ;
+    :volumeNumber "44" .
+
 <https://micheler77.github.io/publications-kg/scale/detail> a skos:Concept ;
     skos:definition "Constructive or decorative detail scale" ;
     skos:inScheme <https://micheler77.github.io/publications-kg/scheme/case-study-scale> ;
@@ -2287,20 +2341,10 @@
     skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
     skos:prefLabel "Anamorphosis" .
 
-<https://micheler77.github.io/publications-kg/keyword/architectural-survey> a skos:Concept ;
-    skos:broader <https://micheler77.github.io/publications-kg/theme/survey-methods> ;
-    skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
-    skos:prefLabel "Architectural Survey" .
-
 <https://micheler77.github.io/publications-kg/keyword/architectural-taxonomy> a skos:Concept ;
     skos:broader <https://micheler77.github.io/publications-kg/theme/artificial-intelligence> ;
     skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
     skos:prefLabel "Architectural Taxonomy" .
-
-<https://micheler77.github.io/publications-kg/keyword/cultural-overfitting> a skos:Concept ;
-    skos:broader <https://micheler77.github.io/publications-kg/theme/artificial-intelligence> ;
-    skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
-    skos:prefLabel "Cultural Overfitting" .
 
 <https://micheler77.github.io/publications-kg/keyword/digital-content> a skos:Concept ;
     skos:broader <https://micheler77.github.io/publications-kg/theme/communication> ;
@@ -3644,9 +3688,6 @@
     :editor "Russo, Michele; Acierno, Marta" ;
     :name "Defensive Architecture of the Mediterranean, vol. XXIV" .
 
-<https://micheler77.github.io/publications-kg/venue/digital-applications-in-archaeology-and-cultural-heritage> a :Periodical ;
-    :name "Digital Applications in Archaeology and Cultural Heritage" .
-
 <https://micheler77.github.io/publications-kg/venue/digital-heritage-2018-new-realities-authenticity-automation-in-the-digital-age> a :Event ;
     :name "Digital Heritage 2018 – New Realities: Authenticity & Automation in the Digital Age" .
 
@@ -3689,6 +3730,10 @@
 
 <https://micheler77.github.io/publications-kg/venue/first-international-congress-on-construction-history> a :Event ;
     :name "First International Congress on Construction History" .
+
+<https://micheler77.github.io/publications-kg/venue/forma-relevii-leredita-e-il-futuro-della-documentazione-del-patrimonio-tra-misur> a :Book ;
+    :editor "Parrinello, Sandro; Dell’Amico, Anna; Forfori, Maria Chiara" ;
+    :name "FORMA releviī. L’eredità e il futuro della documentazione del patrimonio tra misura, interpretazione e costruzione del sapere digitale" .
 
 <https://micheler77.github.io/publications-kg/venue/fortmed-2020-international-society-for-mediterranean-fortifications> a :Event ;
     :name "FORTMED 2020 – International Society for Mediterranean Fortifications" .
@@ -3950,12 +3995,10 @@
     skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
     skos:prefLabel "Architectural Representation" .
 
-<https://micheler77.github.io/publications-kg/keyword/artificial-intelligence> a skos:Concept ;
-    skos:altLabel "AI",
-        "artificial intelligence" ;
-    skos:broader <https://micheler77.github.io/publications-kg/theme/artificial-intelligence> ;
+<https://micheler77.github.io/publications-kg/keyword/architectural-survey> a skos:Concept ;
+    skos:broader <https://micheler77.github.io/publications-kg/theme/survey-methods> ;
     skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
-    skos:prefLabel "Artificial Intelligence" .
+    skos:prefLabel "Architectural Survey" .
 
 <https://micheler77.github.io/publications-kg/keyword/color-analysis> a skos:Concept ;
     skos:altLabel "analisi del colore",
@@ -3967,12 +4010,10 @@
     skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
     skos:prefLabel "Color Analysis" .
 
-<https://micheler77.github.io/publications-kg/keyword/deep-learning> a skos:Concept ;
-    skos:altLabel "DL",
-        "deep learning" ;
+<https://micheler77.github.io/publications-kg/keyword/cultural-overfitting> a skos:Concept ;
     skos:broader <https://micheler77.github.io/publications-kg/theme/artificial-intelligence> ;
     skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
-    skos:prefLabel "Deep Learning" .
+    skos:prefLabel "Cultural Overfitting" .
 
 <https://micheler77.github.io/publications-kg/keyword/deterioration-mapping> a skos:Concept ;
     skos:altLabel "degradation map",
@@ -3980,15 +4021,6 @@
     skos:broader <https://micheler77.github.io/publications-kg/theme/conservation> ;
     skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
     skos:prefLabel "Deterioration Mapping" .
-
-<https://micheler77.github.io/publications-kg/keyword/knowledge-graph> a skos:Concept ;
-    skos:altLabel "graph database",
-        "knowledge graph",
-        "ontology",
-        "property graph" ;
-    skos:broader <https://micheler77.github.io/publications-kg/theme/digital-modelling> ;
-    skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
-    skos:prefLabel "Knowledge Graph" .
 
 <https://micheler77.github.io/publications-kg/keyword/level-of-detail> a skos:Concept ;
     skos:altLabel "LOD",
@@ -4075,9 +4107,6 @@
 
 <https://micheler77.github.io/publications-kg/place/canossa-reggio-emilia-italy> a :Place ;
     :name "Canossa, Reggio Emilia, Italy" .
-
-<https://micheler77.github.io/publications-kg/place/lucca-tuscany-italy> a :Place ;
-    :name "Lucca, Tuscany, Italy" .
 
 <https://micheler77.github.io/publications-kg/place/verona-veneto-italy> a :Place ;
     :name "Verona, Veneto, Italy" .
@@ -4976,6 +5005,9 @@
     skos:inScheme <https://micheler77.github.io/publications-kg/scheme/macro-themes> ;
     skos:prefLabel "Generative AI" .
 
+<https://micheler77.github.io/publications-kg/venue/digital-applications-in-archaeology-and-cultural-heritage> a :Periodical ;
+    :name "Digital Applications in Archaeology and Cultural Heritage" .
+
 <https://micheler77.github.io/publications-kg/venue/early-modern-age-fortifications-knowledge-for-management-conservation-and-valori> a :Book ;
     :editor "Bevilacqua, Marco Giorgio; Spallone, Roberta; Russo, Michele; Giordano, Andrea" ;
     :name "Early Modern Age Fortifications. Knowledge for Management, Conservation and Valorisation" .
@@ -5010,6 +5042,13 @@
 
 <https://micheler77.github.io/publications-kg/venue/spie-electronic-imaging-2005-videometrics-viii> a :Event ;
     :name "SPIE Electronic Imaging 2005 – Videometrics VIII" .
+
+<https://micheler77.github.io/publications-kg/keyword/artificial-intelligence> a skos:Concept ;
+    skos:altLabel "AI",
+        "artificial intelligence" ;
+    skos:broader <https://micheler77.github.io/publications-kg/theme/artificial-intelligence> ;
+    skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
+    skos:prefLabel "Artificial Intelligence" .
 
 <https://micheler77.github.io/publications-kg/keyword/composite-beams> a skos:Concept ;
     skos:altLabel "composite beams",
@@ -5062,6 +5101,15 @@
     skos:broader <https://micheler77.github.io/publications-kg/theme/historical-architecture> ;
     skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
     skos:prefLabel "Historical Architecture" .
+
+<https://micheler77.github.io/publications-kg/keyword/knowledge-graph> a skos:Concept ;
+    skos:altLabel "graph database",
+        "knowledge graph",
+        "ontology",
+        "property graph" ;
+    skos:broader <https://micheler77.github.io/publications-kg/theme/digital-modelling> ;
+    skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
+    skos:prefLabel "Knowledge Graph" .
 
 <https://micheler77.github.io/publications-kg/keyword/numerical-simulation> a skos:Concept ;
     skos:altLabel "FEM",
@@ -5198,6 +5246,9 @@
 
 <https://micheler77.github.io/publications-kg/place/bologna-emilia-romagna-italy> a :Place ;
     :name "Bologna, Emilia-Romagna, Italy" .
+
+<https://micheler77.github.io/publications-kg/place/lucca-tuscany-italy> a :Place ;
+    :name "Lucca, Tuscany, Italy" .
 
 <https://micheler77.github.io/publications-kg/place/pompeii-campania-italy> a :Place ;
     :name "Pompeii, Campania, Italy" .
@@ -5774,6 +5825,13 @@
     skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
     skos:prefLabel "Algorithmic Modelling" .
 
+<https://micheler77.github.io/publications-kg/keyword/deep-learning> a skos:Concept ;
+    skos:altLabel "DL",
+        "deep learning" ;
+    skos:broader <https://micheler77.github.io/publications-kg/theme/artificial-intelligence> ;
+    skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
+    skos:prefLabel "Deep Learning" .
+
 <https://micheler77.github.io/publications-kg/keyword/generative-ai> a skos:Concept ;
     skos:altLabel "AI generativa",
         "AI-GEN",
@@ -5790,23 +5848,6 @@
     skos:broader <https://micheler77.github.io/publications-kg/theme/architectural-drawing> ;
     skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
     skos:prefLabel "Geometry" .
-
-<https://micheler77.github.io/publications-kg/keyword/machine-learning> a skos:Concept ;
-    skos:altLabel "ML",
-        "machine learning",
-        "random forest" ;
-    skos:broader <https://micheler77.github.io/publications-kg/theme/artificial-intelligence> ;
-    skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
-    skos:prefLabel "Machine Learning" .
-
-<https://micheler77.github.io/publications-kg/keyword/point-cloud-classification> a skos:Concept ;
-    skos:altLabel "3D classification",
-        "classification",
-        "hierarchical segmentation",
-        "semantic segmentation" ;
-    skos:broader <https://micheler77.github.io/publications-kg/theme/3d-data> ;
-    skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
-    skos:prefLabel "Point Cloud Classification" .
 
 <https://micheler77.github.io/publications-kg/person/alessandri-claudio> a :Person ;
     :alternateName "Alessandri, C.",
@@ -6359,6 +6400,14 @@
     skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
     skos:prefLabel "Iconographic Analysis" .
 
+<https://micheler77.github.io/publications-kg/keyword/machine-learning> a skos:Concept ;
+    skos:altLabel "ML",
+        "machine learning",
+        "random forest" ;
+    skos:broader <https://micheler77.github.io/publications-kg/theme/artificial-intelligence> ;
+    skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
+    skos:prefLabel "Machine Learning" .
+
 <https://micheler77.github.io/publications-kg/keyword/massive-digitization> a skos:Concept ;
     skos:altLabel "large-scale 3D digitization",
         "mass digitization",
@@ -6366,6 +6415,15 @@
     skos:broader <https://micheler77.github.io/publications-kg/theme/3d-data> ;
     skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
     skos:prefLabel "Massive Digitization" .
+
+<https://micheler77.github.io/publications-kg/keyword/point-cloud-classification> a skos:Concept ;
+    skos:altLabel "3D classification",
+        "classification",
+        "hierarchical segmentation",
+        "semantic segmentation" ;
+    skos:broader <https://micheler77.github.io/publications-kg/theme/3d-data> ;
+    skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
+    skos:prefLabel "Point Cloud Classification" .
 
 <https://micheler77.github.io/publications-kg/keyword/reconstructive-bim-modelling> a skos:Concept ;
     skos:altLabel "BIM modelling for heritage",
@@ -6380,16 +6438,6 @@
     skos:broader <https://micheler77.github.io/publications-kg/theme/survey-methods> ;
     skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
     skos:prefLabel "Structure from Motion" .
-
-<https://micheler77.github.io/publications-kg/keyword/uav-survey> a skos:Concept ;
-    skos:altLabel "RPAS",
-        "drone survey",
-        "uav",
-        "ultralight RPAS",
-        "ultralight UAV" ;
-    skos:broader <https://micheler77.github.io/publications-kg/theme/survey-methods> ;
-    skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
-    skos:prefLabel "UAV Survey" .
 
 <https://micheler77.github.io/publications-kg/person/giugliano-alessandra-marina> a :Person ;
     :alternateName "A.M. Giugliano",
@@ -6415,11 +6463,6 @@
 <https://micheler77.github.io/publications-kg/person/menconero-sofia> a :Person ;
     :alternateName "Menconero, S." ;
     :name "Menconero, Sofia" .
-
-<https://micheler77.github.io/publications-kg/person/pupi-enrico> a :Person ;
-    :alternateName "E. Pupi",
-        "Pupi, E." ;
-    :name "Pupi, Enrico" .
 
 <https://micheler77.github.io/publications-kg/publication/2004_Alessandri_HighTechnologyTimber> a :ScholarlyArticle ;
     kg:caseStudyScale <https://micheler77.github.io/publications-kg/scale/architectural> ;
@@ -6745,6 +6788,16 @@
     skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
     skos:prefLabel "Point Cloud" .
 
+<https://micheler77.github.io/publications-kg/keyword/uav-survey> a skos:Concept ;
+    skos:altLabel "RPAS",
+        "drone survey",
+        "uav",
+        "ultralight RPAS",
+        "ultralight UAV" ;
+    skos:broader <https://micheler77.github.io/publications-kg/theme/survey-methods> ;
+    skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
+    skos:prefLabel "UAV Survey" .
+
 <https://micheler77.github.io/publications-kg/person/manferdini-anna-maria> a :Person ;
     :alternateName "A.M. Manferdini",
         "Manferdini, A.M." ;
@@ -6754,6 +6807,11 @@
     :alternateName "F. Natta",
         "Natta, F." ;
     :name "Natta, Fabrizio" .
+
+<https://micheler77.github.io/publications-kg/person/pupi-enrico> a :Person ;
+    :alternateName "E. Pupi",
+        "Pupi, E." ;
+    :name "Pupi, Enrico" .
 
 <https://micheler77.github.io/publications-kg/person/russo-valentina> a :Person ;
     :alternateName "Russo, V.",
@@ -7011,14 +7069,6 @@
     skos:inScheme <https://micheler77.github.io/publications-kg/scheme/macro-themes> ;
     skos:prefLabel "Heritage" .
 
-<https://micheler77.github.io/publications-kg/keyword/hbim> a skos:Concept ;
-    skos:altLabel "HBIM",
-        "Heritage BIM",
-        "Historic Building Information Modelling" ;
-    skos:broader <https://micheler77.github.io/publications-kg/theme/digital-modelling> ;
-    skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
-    skos:prefLabel "HBIM" .
-
 <https://micheler77.github.io/publications-kg/person/angheleddu-davide> a :Person ;
     :alternateName "Angheleddu, D." ;
     :name "Angheleddu, Davide" .
@@ -7168,6 +7218,14 @@
     skos:inScheme <https://micheler77.github.io/publications-kg/scheme/macro-themes> ;
     skos:prefLabel "Architectural Drawing" .
 
+<https://micheler77.github.io/publications-kg/keyword/hbim> a skos:Concept ;
+    skos:altLabel "HBIM",
+        "Heritage BIM",
+        "Historic Building Information Modelling" ;
+    skos:broader <https://micheler77.github.io/publications-kg/theme/digital-modelling> ;
+    skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
+    skos:prefLabel "HBIM" .
+
 <https://micheler77.github.io/publications-kg/keyword/nautical-design> a skos:Concept ;
     skos:altLabel "design nautico",
         "hull design",
@@ -7236,16 +7294,6 @@
     skos:inScheme <https://micheler77.github.io/publications-kg/scheme/macro-themes> ;
     skos:prefLabel "Historical Architecture" .
 
-<https://micheler77.github.io/publications-kg/keyword/fortifications> a skos:Concept ;
-    skos:altLabel "castle",
-        "fortifications",
-        "fortified architecture",
-        "medieval fortifications",
-        "military architecture" ;
-    skos:broader <https://micheler77.github.io/publications-kg/theme/historical-architecture> ;
-    skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
-    skos:prefLabel "Fortifications" .
-
 <https://micheler77.github.io/publications-kg/keyword/visual-storytelling> a skos:Concept ;
     skos:altLabel "communication",
         "visual communication",
@@ -7261,6 +7309,16 @@
     skos:broader <https://micheler77.github.io/publications-kg/theme/extended-reality> ;
     skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
     skos:prefLabel "Augmented Reality" .
+
+<https://micheler77.github.io/publications-kg/keyword/fortifications> a skos:Concept ;
+    skos:altLabel "castle",
+        "fortifications",
+        "fortified architecture",
+        "medieval fortifications",
+        "military architecture" ;
+    skos:broader <https://micheler77.github.io/publications-kg/theme/historical-architecture> ;
+    skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
+    skos:prefLabel "Fortifications" .
 
 <https://micheler77.github.io/publications-kg/keyword/interpretive-reconstruction> a skos:Concept ;
     skos:altLabel "interpretive reconstruction",
@@ -7316,10 +7374,6 @@
     skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
     skos:prefLabel "Sensor Integration" .
 
-<https://micheler77.github.io/publications-kg/person/spallone-roberta> a :Person ;
-    :alternateName "Spallone, R." ;
-    :name "Spallone, Roberta" .
-
 <https://micheler77.github.io/publications-kg/scale/urban> a skos:Concept ;
     skos:definition "City or urban district scale" ;
     skos:inScheme <https://micheler77.github.io/publications-kg/scheme/case-study-scale> ;
@@ -7334,6 +7388,10 @@
     skos:broader <https://micheler77.github.io/publications-kg/theme/heritage> ;
     skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
     skos:prefLabel "Virtual Archaeology" .
+
+<https://micheler77.github.io/publications-kg/person/spallone-roberta> a :Person ;
+    :alternateName "Spallone, R." ;
+    :name "Spallone, Roberta" .
 
 <https://micheler77.github.io/publications-kg/person/micoli-laura-loredana> a :Person ;
     :alternateName "L.L. Micoli",
@@ -7371,13 +7429,13 @@
     skos:inScheme <https://micheler77.github.io/publications-kg/scheme/keywords> ;
     skos:prefLabel "Reality-Based Modelling" .
 
-<https://micheler77.github.io/publications-kg/person/flenghi-giulia> a :Person ;
-    :alternateName "Flenghi, G." ;
-    :name "Flenghi, Giulia" .
-
 <https://micheler77.github.io/publications-kg/theme/survey-methods> a skos:Concept ;
     skos:inScheme <https://micheler77.github.io/publications-kg/scheme/macro-themes> ;
     skos:prefLabel "Survey Methods" .
+
+<https://micheler77.github.io/publications-kg/person/flenghi-giulia> a :Person ;
+    :alternateName "Flenghi, G." ;
+    :name "Flenghi, Giulia" .
 
 <https://micheler77.github.io/publications-kg/place/rome-lazio-italy> a :Place ;
     :name "Rome, Lazio, Italy" .
